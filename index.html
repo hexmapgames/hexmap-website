@@ -122,6 +122,21 @@
   .btn-navy:hover{background:var(--navy-2);transform:translateY(-2px);}
   .btn-ghost{background:transparent;color:var(--navy);border:1px solid var(--navy);}
   .btn-ghost:hover{background:var(--navy);color:#fff;}
+  .join-cta{
+    margin-top:28px;padding:22px 26px;
+    background:var(--card);border:1px solid var(--line);
+    border-left:4px solid var(--orange);border-radius:12px;
+    display:flex;align-items:center;gap:22px;flex-wrap:wrap;max-width:640px;
+  }
+  .join-blurb{margin:0;flex:1;min-width:220px;color:var(--ink-soft);font-size:0.96rem;line-height:1.5;}
+  .btn-orange{
+    display:inline-block;flex:none;padding:12px 22px;border-radius:8px;
+    background:var(--orange);color:#fff;
+    font-family:'JetBrains Mono',monospace;font-weight:700;font-size:13px;
+    letter-spacing:0.04em;text-transform:uppercase;
+    transition:background .2s,transform .2s;text-decoration:none;white-space:nowrap;
+  }
+  .btn-orange:hover{background:var(--orange-dk);transform:translateY(-2px);}
 
   .board-card{
     position:relative;background:var(--card);border:1px solid var(--line);
@@ -420,6 +435,10 @@
         <div class="cta-row reveal">
           <a class="btn btn-primary" href="#game">See Our Games</a>
           <a class="btn btn-ghost" href="#studio">Meet the Studio</a>
+        </div>
+        <div class="join-cta reveal">
+          <p class="join-blurb">Get major development updates, demo news, playtest opportunities and release announcements, plus a special TGM animated character GIF as a welcome gift.</p>
+          <a class="btn-orange" href="https://thieves-guild-master.kit.com/62e73ce03c" target="_blank" rel="noopener">Join the Guild</a>
         </div>
       </div>
 
