@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<!-- HexMap Games: Press Kit · Thieves Guild Master
+     GENERATED FILE. Edit tools/presskit/ (template, strings, css) and run:
+     python tools/presskit/build.py -->
+<html lang="{{html_lang}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{page_title}}</title>
+<meta name="description" content="{{meta_description}}">
+<link rel="canonical" href="{{canonical}}">
+{{alternates}}
+<meta property="og:title" content="{{page_title}}">
+<meta property="og:description" content="{{meta_description}}">
+<meta property="og:url" content="{{canonical}}">
+<meta property="og:image" content="https://www.hexmap.games/assets/key-art/key-art.png">
+<meta property="og:locale" content="{{og_locale}}">
+<link rel="icon" type="image/png" href="{{root}}assets/hexmap-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mada:wght@500;600;700&family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+{{css}}</style>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav>
+  <a class="brand" href="{{root}}index.html">
+    <img src="{{root}}assets/hexmap-mark.png" alt="HexMap Games">
+    <span class="brand-name">Hex<b>Map</b> Games</span>
+  </a>
+  <div class="nav-right">
+    <div class="nav-links">
+      <a href="#facts">{{nav_facts}}</a>
+      <a href="#key-art">{{nav_key_art}}</a>
+      <a href="#about">{{nav_about}}</a>
+      <a href="#features">{{nav_features}}</a>
+      <a href="#assets">{{nav_assets}}</a>
+      <a class="nav-cta" href="#contact">{{nav_contact}}</a>
+    </div>
+    <div class="lang-switch" role="navigation" aria-label="{{lang_switch_label}}">
+{{lang_links}}
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<header>
+  <div class="wrap">
+    <div class="kicker">{{kicker}}</div>
+    <h1>Thieves Guild Master<br><em>{{h1_em}}</em></h1>
+    <p class="hero-sub">{{hero_sub}}</p>
+    <div class="hero-meta">
+      <span class="chip hot">{{chip_status}}</span>
+      <span class="chip">{{chip_release}}</span>
+      <span class="chip">{{demo_line}}</span>
+      <span class="chip">{{platforms}}</span>
+      <span class="chip">{{chip_genre}}</span>
+    </div>
+  </div>
+</header>
+
+<!-- ===== FACT SHEET ===== -->
+<section id="facts">
+  <div class="wrap">
+    <div class="sec-tag">◆ {{facts_tag}}</div>
+    <h2>{{facts_h2}}</h2>
+    <div class="fact-grid">
+      <div class="fact"><div class="fk">{{fk_title}}</div><div class="fv">Thieves Guild Master</div></div>
+      <div class="fact"><div class="fk">{{fk_developer}}</div><div class="fv">HexMap Games</div></div>
+      <div class="fact"><div class="fk">{{fk_release}}</div><div class="fv">{{fv_release}}<div class="fsub">{{demo_line}}</div></div></div>
+      <div class="fact"><div class="fk">{{fk_platforms}}</div><div class="fv">{{platforms}}</div></div>
+      <div class="fact"><div class="fk">{{fk_genre}}</div><div class="fv">{{fv_genre}}</div></div>
+      <div class="fact"><div class="fk">{{fk_players}}</div><div class="fv">{{fv_players}}</div></div>
+      <div class="fact"><div class="fk">{{fk_languages}}</div><div class="fv">{{fv_languages}}</div></div>
+      <div class="fact"><div class="fk">{{fk_steam}}</div><div class="fv"><a href="https://store.steampowered.com/app/4372150/" target="_blank" rel="noopener">store.steampowered.com →</a></div></div>
+      <div class="fact"><div class="fk">{{fk_website}}</div><div class="fv"><a href="https://www.hexmap.games" target="_blank" rel="noopener">www.hexmap.games</a></div></div>
+      <div class="fact"><div class="fk">{{fk_price}}</div><div class="fv">{{fv_price}}</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== KEY ART & STEAM CAPSULES ===== -->
+<section id="key-art">
+  <div class="wrap">
+    <div class="sec-tag">◆ {{keyart_tag}}</div>
+    <h2>{{keyart_h2}}</h2>
+    <p>{{keyart_intro}}</p>
+    <div class="art-grid">
+{{key_art_items}}
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT THE GAME ===== -->
+<section id="about">
+  <div class="wrap">
+    <div class="sec-tag">◆ {{about_tag}}</div>
+    <h2>{{about_h2}}</h2>
+
+    <div class="desc-block">
+      <div class="dl">{{short_label}}</div>
+      <p>{{short_desc}}</p>
+    </div>
+
+    <div class="desc-block">
+      <div class="dl">{{full_label}}</div>
+{{full_desc}}
+    </div>
+
+    <div class="desc-block">
+      <div class="dl">{{oneline_label}}</div>
+      <p style="font-family:'Mada',system-ui,sans-serif;font-size:1.15rem;font-style:italic;color:var(--navy);">{{oneline}}</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== KEY FEATURES ===== -->
+<section id="features">
+  <div class="wrap">
+    <div class="sec-tag">◆ {{features_tag}}</div>
+    <h2>{{features_h2}}</h2>
+    <div class="feat-grid">
+{{features}}
+    </div>
+  </div>
+</section>
+
+<!-- ===== STUDIO ===== -->
+<section id="studio">
+  <div class="wrap">
+    <div class="sec-tag">◆ {{studio_tag}}</div>
+    <h2>{{studio_h2}}</h2>
+    <p class="lead">{{studio_lead}}</p>
+    <p>{{studio_body}}</p>
+
+    <div class="pullquote" style="margin-top:24px;">
+      <div class="phex"></div>
+      <div class="pq-text">{{quote}}</div>
+      <div class="pq-by">— HexMap Games</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ASSETS ===== -->
+<section id="assets">
+  <div class="wrap">
+    <div class="sec-tag">◆ {{assets_tag}}</div>
+    <h2>{{assets_h2}}</h2>
+    <p>{{assets_intro}}</p>
+
+    <div class="dl-all" style="margin-top:22px;">
+      <div class="dhex"></div>
+      <a class="dico" href="{{zip}}" download aria-label="{{zip_aria}}">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12M7 11l5 5 5-5M4 19h16"/></svg>
+      </a>
+      <div class="dinfo">
+        <div class="dt">{{zip_title}}</div>
+        <div class="dd">{{zip_desc}}</div>
+      </div>
+      <a class="abtn abtn-orange" href="{{zip}}" download>{{zip_button}}</a>
+    </div>
+
+    <h3 style="margin-top:6px;">{{shots_h3}}</h3>
+    <div class="shots">
+{{shots}}
+    </div>
+
+    <h3>{{logos_h3}}</h3>
+    <div class="asset-list">
+      <div class="asset">
+        <div class="aico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7l9-4 9 4-9 4z"/><path d="M3 7v8l9 4 9-4V7"/></svg></div>
+        <div class="ainfo">
+          <div class="an">{{logo_tgm_name}}</div>
+          <div class="ad">{{logo_tgm_desc}}</div>
+        </div>
+        <a class="abtn abtn-orange" href="{{root}}assets/tgm-logo.png" download>{{download}}</a>
+      </div>
+      <div class="asset">
+        <div class="aico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 L21 7 L21 17 L12 22 L3 17 L3 7 Z"/></svg></div>
+        <div class="ainfo">
+          <div class="an">{{logo_light_name}}</div>
+          <div class="ad">{{logo_light_desc}}</div>
+        </div>
+        <a class="abtn abtn-orange" href="{{root}}assets/hexmap-logo.png" download>{{download}}</a>
+      </div>
+      <div class="asset">
+        <div class="aico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 L21 7 L21 17 L12 22 L3 17 L3 7 Z"/></svg></div>
+        <div class="ainfo">
+          <div class="an">{{logo_dark_name}}</div>
+          <div class="ad">{{logo_dark_desc}}</div>
+        </div>
+        <a class="abtn abtn-orange" href="{{root}}assets/HexMap-logo-white.png" download>{{download}}</a>
+      </div>
+      <div class="asset">
+        <div class="aico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 L21 7 L21 17 L12 22 L3 17 L3 7 Z"/><path d="M12 8l4.6 2.6v5L12 18l-4.6-2.6v-5z"/></svg></div>
+        <div class="ainfo">
+          <div class="an">{{logo_mark_name}}</div>
+          <div class="ad">{{logo_mark_desc}}</div>
+        </div>
+        <a class="abtn abtn-orange" href="{{root}}assets/hexmap-mark.png" download>{{download}}</a>
+      </div>
+      <div class="asset">
+        <div class="aico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h14v16l-7-4-7 4z"/></svg></div>
+        <div class="ainfo">
+          <div class="an">{{steam_name}}</div>
+          <div class="ad">{{steam_desc}}</div>
+        </div>
+        <a class="abtn abtn-navy" href="https://store.steampowered.com/app/4372150/" target="_blank" rel="noopener">{{steam_button}}</a>
+      </div>
+      <div class="asset">
+        <div class="aico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 7.2a3 3 0 0 0-2.1-2.1C19.5 4.5 12 4.5 12 4.5s-7.5 0-9.4.6A3 3 0 0 0 .5 7.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-4.8ZM9.6 15.6V8.4l6.2 3.6-6.2 3.6Z"/></svg></div>
+        <div class="ainfo">
+          <div class="an">{{video_name}}</div>
+          <div class="ad">{{video_desc}}</div>
+        </div>
+        <a class="abtn abtn-navy" href="https://www.youtube.com/@HexMapGames" target="_blank" rel="noopener">{{video_button}}</a>
+      </div>
+    </div>
+    <div class="note">
+      <strong>{{coverage_label}}</strong> {{coverage_text}}
+    </div>
+  </div>
+</section>
+
+<!-- ===== LIGHTBOX ===== -->
+<div class="lightbox" id="lightbox">
+  <button class="lb-close" id="lbClose" aria-label="{{lb_close}}">&times;</button>
+  <button class="lb-nav lb-prev" id="lbPrev" aria-label="{{lb_prev}}">&#8249;</button>
+  <img id="lbImg" src="" alt="">
+  <button class="lb-nav lb-next" id="lbNext" aria-label="{{lb_next}}">&#8250;</button>
+  <div class="lb-cap" id="lbCap"></div>
+</div>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-tag">◆ {{contact_tag}}</div>
+    <h2>{{contact_h2}}</h2>
+    <p>{{contact_intro}}</p>
+    <div class="contact-grid">
+      <div class="ccard">
+        <div class="cl">{{cl_press}}</div>
+        <div class="cv"><a href="mailto:press@hexmapgames.com">press@hexmapgames.com</a></div>
+      </div>
+      <div class="ccard">
+        <div class="cl">{{cl_general}}</div>
+        <div class="cv"><a href="mailto:hello@hexmapgames.com">hello@hexmapgames.com</a></div>
+      </div>
+      <div class="ccard">
+        <div class="cl">{{cl_studio}}</div>
+        <div class="cv">HexMap Games</div>
+      </div>
+      <div class="ccard">
+        <div class="cl">{{cl_website}}</div>
+        <div class="cv"><a href="https://www.hexmap.games" target="_blank" rel="noopener">www.hexmap.games</a></div>
+      </div>
+    </div>
+    <div class="social-row">
+      <a href="https://store.steampowered.com/app/4372150/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.98 2A10 10 0 0 0 2.06 11l5.34 2.2a2.83 2.83 0 0 1 1.6-.5h.14l2.37-3.44v-.05a3.78 3.78 0 1 1 3.78 3.78h-.09l-3.39 2.42v.12a2.84 2.84 0 0 1-5.65.42L2.36 14A10 10 0 1 0 11.98 2Zm-3.7 15.18-1.22-.5a2.13 2.13 0 0 0 3.92-.18 2.13 2.13 0 0 0-2.7-2.78l1.26.52a1.57 1.57 0 1 1-1.26 2.92Zm9.97-7.66a2.52 2.52 0 1 0-2.52 2.52 2.52 2.52 0 0 0 2.52-2.52Zm-4.4 0a1.9 1.9 0 1 1 1.9 1.89 1.9 1.9 0 0 1-1.9-1.89Z"/></svg>
+        Steam
+      </a>
+      <a href="https://x.com/tgm_hexmap" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-6.9 7.9L23 22h-6.4l-5-6.5L5.8 22H2.7l7.4-8.4L1.5 2H8l4.5 6 5.4-6Zm-1.1 18h1.7L7.3 3.8H5.5L17.8 20Z"/></svg>
+        X / Twitter
+      </a>
+      <a href="https://www.youtube.com/@HexMapGames" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 7.2a3 3 0 0 0-2.1-2.1C19.5 4.5 12 4.5 12 4.5s-7.5 0-9.4.6A3 3 0 0 0 .5 7.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-4.8ZM9.6 15.6V8.4l6.2 3.6-6.2 3.6Z"/></svg>
+        YouTube
+      </a>
+      <a href="https://discord.gg/JzdPgnDEnr" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.2.5a18 18 0 0 1 4.3 1.4 16.6 16.6 0 0 0-14.9 0A18.2 18.2 0 0 1 8.9 3.5L8.6 3a19.7 19.7 0 0 0-4.9 1.4C.6 9 0 13.5.3 17.9a19.9 19.9 0 0 0 6 3l.8-1.3a13 13 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4a12.7 12.7 0 0 1-2 1l.8 1.3a19.8 19.8 0 0 0 6-3c.5-5.2-.7-9.6-3.5-13.5ZM8.3 15.3c-1.2 0-2.1-1.1-2.1-2.4 0-1.3.9-2.4 2.1-2.4s2.2 1.1 2.1 2.4c0 1.3-.9 2.4-2.1 2.4Zm7.4 0c-1.2 0-2.1-1.1-2.1-2.4 0-1.3.9-2.4 2.1-2.4s2.2 1.1 2.1 2.4c0 1.3-.9 2.4-2.1 2.4Z"/></svg>
+        Discord
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="wrap">
+    <div class="foot-in">
+      <a class="foot-brand" href="{{root}}index.html">
+        <img src="{{root}}assets/hexmap-mark.png" alt="HexMap Games">
+        <span class="fb-name">Hex<b>Map</b> Games</span>
+      </a>
+      <span class="fmeta">
+        © 2026 HexMap Games · {{trademark}} ·
+        <a href="{{root}}index.html">{{back_to_site}}</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+{{js}}</script>
+
+</body>
+</html>

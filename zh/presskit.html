@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<!-- HexMap Games: Press Kit · Thieves Guild Master
+     GENERATED FILE. Edit tools/presskit/ (template, strings, css) and run:
+     python tools/presskit/build.py -->
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>新闻资料包：Thieves Guild Master · HexMap Games</title>
+<meta name="description" content="HexMap Games开发的回合制盗贼公会经营策略游戏Thieves Guild Master官方新闻资料包，包含游戏概况、特色、素材与联系方式。">
+<link rel="canonical" href="https://www.hexmap.games/zh/presskit">
+<link rel="alternate" hreflang="en" href="https://www.hexmap.games/presskit">
+<link rel="alternate" hreflang="ja" href="https://www.hexmap.games/ja/presskit">
+<link rel="alternate" hreflang="ko" href="https://www.hexmap.games/ko/presskit">
+<link rel="alternate" hreflang="zh-Hans" href="https://www.hexmap.games/zh/presskit">
+<link rel="alternate" hreflang="x-default" href="https://www.hexmap.games/presskit">
+<meta property="og:title" content="新闻资料包：Thieves Guild Master · HexMap Games">
+<meta property="og:description" content="HexMap Games开发的回合制盗贼公会经营策略游戏Thieves Guild Master官方新闻资料包，包含游戏概况、特色、素材与联系方式。">
+<meta property="og:url" content="https://www.hexmap.games/zh/presskit">
+<meta property="og:image" content="https://www.hexmap.games/assets/key-art/key-art.png">
+<meta property="og:locale" content="zh_CN">
+<link rel="icon" type="image/png" href="../assets/hexmap-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mada:wght@500;600;700&family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#023048; --navy-2:#0a3f5c; --orange:#ea6b34; --orange-dk:#d4571f;
+    --paper:#f6f3ec; --paper-2:#efe9dc; --card:#ffffff;
+    --ink:#023048; --ink-soft:#4f6571; --line:#e0d9c8; --line-soft:#ebe5d7;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--paper);color:var(--ink);
+    font-family:'Outfit',system-ui,sans-serif;font-size:17px;line-height:1.62;
+    overflow-x:hidden;-webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none;}
+  ::selection{background:var(--orange);color:#fff;}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 32px;}
+
+  /* ---- NAV ---- */
+  nav{
+    position:fixed;top:0;left:0;right:0;z-index:1000;
+    display:flex;justify-content:space-between;align-items:center;
+    padding:14px 32px;background:rgba(246,243,236,0.94);
+    border-bottom:1px solid var(--line);backdrop-filter:blur(10px);
+  }
+  .brand{display:flex;align-items:center;gap:11px;}
+  .brand img{width:34px;height:auto;display:block;}
+  .brand-name{font-family:'Mada',system-ui,sans-serif;font-weight:700;font-size:18px;color:var(--navy);}
+  .brand-name b{color:var(--orange);}
+  .nav-links{display:flex;gap:26px;align-items:center;}
+  .nav-links a{font-size:13px;font-weight:500;color:var(--ink-soft);transition:.2s;}
+  .nav-links a:hover{color:var(--orange);}
+  .nav-cta{
+    font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;
+    letter-spacing:.04em;text-transform:uppercase;
+    background:var(--navy);color:#fff!important;padding:8px 15px;border-radius:7px;
+  }
+  .nav-cta:hover{background:var(--orange);}
+  @media(max-width:760px){.nav-links a:not(.nav-cta){display:none;}}
+
+  /* ---- HERO ---- */
+  header{
+    position:relative;padding:150px 0 70px;
+    background:
+      radial-gradient(ellipse at 85% 15%,rgba(234,107,52,0.12),transparent 55%),
+      var(--paper);
+    border-bottom:1px solid var(--line);
+  }
+  .kicker{
+    display:inline-flex;align-items:center;gap:9px;
+    font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;
+    letter-spacing:.16em;text-transform:uppercase;color:var(--orange);
+    margin-bottom:18px;
+  }
+  .kicker::before{
+    content:"";width:20px;height:20px;background:var(--orange);
+    -webkit-mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M12 2 L21 7 L21 17 L12 22 L3 17 L3 7 Z'/></svg>") center/contain no-repeat;
+            mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M12 2 L21 7 L21 17 L12 22 L3 17 L3 7 Z'/></svg>") center/contain no-repeat;
+  }
+  h1{
+    font-family:'Mada',system-ui,sans-serif;font-weight:600;
+    font-size:clamp(2.4rem,5.2vw,3.9rem);line-height:1.06;
+    color:var(--navy);letter-spacing:-0.01em;
+  }
+  h1 em{font-style:normal;color:var(--orange);}
+  .hero-sub{font-size:1.18rem;color:var(--ink-soft);max-width:600px;margin-top:20px;}
+  .hero-meta{
+    display:flex;gap:10px;flex-wrap:wrap;margin-top:26px;
+  }
+  .chip{
+    font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;
+    letter-spacing:.05em;color:var(--navy);
+    background:var(--card);border:1px solid var(--line);
+    padding:7px 13px;border-radius:100px;
+  }
+  .chip.hot{background:var(--orange);color:#fff;border-color:var(--orange);}
+
+  /* ---- SECTION SCAFFOLD ---- */
+  section{padding:64px 0;border-bottom:1px solid var(--line);}
+  section:last-of-type{border-bottom:none;}
+  .sec-tag{
+    font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;
+    letter-spacing:.16em;text-transform:uppercase;color:var(--orange);
+    margin-bottom:14px;
+  }
+  h2{
+    font-family:'Mada',system-ui,sans-serif;font-weight:600;
+    font-size:clamp(1.6rem,3.2vw,2.3rem);color:var(--navy);
+    line-height:1.18;margin-bottom:20px;letter-spacing:-0.01em;
+  }
+  h3{
+    font-family:'Mada',system-ui,sans-serif;font-weight:600;font-size:1.2rem;
+    color:var(--navy);margin:26px 0 8px;
+  }
+  p{margin-bottom:14px;color:var(--ink-soft);}
+  p:last-child{margin-bottom:0;}
+  .lead{font-size:1.12rem;}
+
+  /* ---- FACT SHEET ---- */
+  .fact-grid{
+    display:grid;grid-template-columns:1fr 1fr;gap:1px;
+    background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  }
+  @media(max-width:620px){.fact-grid{grid-template-columns:1fr;}}
+  .fact{background:var(--card);padding:18px 22px;}
+  .fact .fk{
+    font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700;
+    letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:4px;
+  }
+  .fact .fv{font-size:1.02rem;color:var(--navy);font-weight:500;}
+  .fact .fv a{color:var(--orange);}
+  .fact .fv a:hover{text-decoration:underline;}
+
+  /* ---- DESCRIPTION BLOCKS ---- */
+  .desc-block{
+    background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:24px 26px;margin-bottom:14px;
+  }
+  .desc-block .dl{
+    font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:700;
+    letter-spacing:.1em;text-transform:uppercase;color:var(--orange);margin-bottom:10px;
+  }
+  .desc-block p:last-child{margin-bottom:0;}
+
+  /* ---- FEATURES ---- */
+  .feat-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+  @media(max-width:680px){.feat-grid{grid-template-columns:1fr;}}
+  .feat{
+    background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:22px 24px;transition:.2s;
+  }
+  .feat:hover{border-color:var(--orange);transform:translateY(-2px);}
+  .feat .fhx{
+    width:38px;height:38px;background:rgba(234,107,52,0.10);
+    display:flex;align-items:center;justify-content:center;
+    clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);
+    margin-bottom:14px;
+  }
+  .feat .fhx svg{width:20px;height:20px;color:var(--orange);}
+  .feat h4{font-family:'Mada',system-ui,sans-serif;font-weight:600;font-size:1.1rem;
+    color:var(--navy);margin-bottom:6px;}
+  .feat p{font-size:.96rem;}
+
+  /* ---- HISTORY / QUOTE ---- */
+  .pullquote{
+    background:var(--navy);color:#fff;border-radius:14px;
+    padding:34px 36px;position:relative;overflow:hidden;
+  }
+  .pullquote .phex{
+    position:absolute;inset:0;opacity:0.5;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='69.28' viewBox='0 0 120 69.28'><g fill='none' stroke='%23ffffff' stroke-width='1' opacity='0.13'><path d='M40 0 L20 34.64 L-20 34.64 L-40 0 L-20 -34.64 L20 -34.64 Z'/><path d='M40 69.28 L20 103.92 L-20 103.92 L-40 69.28 L-20 34.64 L20 34.64 Z'/><path d='M100 34.64 L80 69.28 L40 69.28 L20 34.64 L40 0 L80 0 Z'/><path d='M160 0 L140 34.64 L100 34.64 L80 0 L100 -34.64 L140 -34.64 Z'/><path d='M160 69.28 L140 103.92 L100 103.92 L80 69.28 L100 34.64 L140 34.64 Z'/></g></svg>");
+  }
+  .pullquote .pq-text{
+    position:relative;font-family:'Mada',system-ui,sans-serif;font-size:1.4rem;
+    line-height:1.4;color:#fff;
+  }
+  .pullquote .pq-text .hl{color:var(--orange);font-style:italic;}
+  .pullquote .pq-by{
+    position:relative;margin-top:16px;
+    font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;
+    letter-spacing:.08em;text-transform:uppercase;color:#9fbac8;
+  }
+
+  /* ---- QUOTE CARDS ---- */
+  .quotes{display:flex;flex-direction:column;gap:14px;}
+  .qcard{
+    background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:22px 26px;border-left:3px solid var(--orange);
+  }
+  .qcard .qt{font-family:'Mada',system-ui,sans-serif;font-size:1.12rem;font-style:italic;
+    color:var(--navy);line-height:1.45;}
+  .qcard .qa{
+    font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:700;
+    letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft);margin-top:10px;
+  }
+
+  /* ---- ASSET / DOWNLOAD ROWS ---- */
+  .asset-list{display:flex;flex-direction:column;gap:10px;}
+
+  /* ---- DOWNLOAD-ALL BANNER ---- */
+  .dl-all{
+    display:flex;align-items:center;gap:18px;
+    background:var(--navy);border-radius:13px;padding:22px 26px;
+    margin-bottom:22px;position:relative;overflow:hidden;
+  }
+  .dl-all .dhex{
+    position:absolute;inset:0;opacity:0.5;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='69.28' viewBox='0 0 120 69.28'><g fill='none' stroke='%23ffffff' stroke-width='1' opacity='0.12'><path d='M40 0 L20 34.64 L-20 34.64 L-40 0 L-20 -34.64 L20 -34.64 Z'/><path d='M40 69.28 L20 103.92 L-20 103.92 L-40 69.28 L-20 34.64 L20 34.64 Z'/><path d='M100 34.64 L80 69.28 L40 69.28 L20 34.64 L40 0 L80 0 Z'/><path d='M160 0 L140 34.64 L100 34.64 L80 0 L100 -34.64 L140 -34.64 Z'/><path d='M160 69.28 L140 103.92 L100 103.92 L80 69.28 L100 34.64 L140 34.64 Z'/></g></svg>");
+  }
+  .dl-all .dico{
+    position:relative;flex:none;width:46px;height:46px;
+    background:var(--orange);display:flex;align-items:center;justify-content:center;
+    clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);
+    cursor:pointer;transition:background .2s,transform .2s;
+  }
+  .dl-all .dico:hover{background:var(--orange-dk);transform:translateY(-2px);}
+  .dl-all .dico svg{width:23px;height:23px;color:#fff;}
+  .dl-all .dinfo{position:relative;flex:1;min-width:0;}
+  .dl-all .dt{font-family:'Mada',system-ui,sans-serif;font-weight:600;font-size:1.14rem;color:#fff;}
+  .dl-all .dd{font-size:.92rem;color:#9fbac8;}
+  .dl-all .abtn{position:relative;}
+
+  /* ---- SCREENSHOT GALLERY ---- */
+  .shots{
+    display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:8px;
+  }
+  @media(max-width:760px){.shots{grid-template-columns:1fr 1fr;}}
+  @media(max-width:480px){.shots{grid-template-columns:1fr;}}
+  .shot{
+    position:relative;border:1px solid var(--line);border-radius:11px;
+    overflow:hidden;cursor:pointer;background:#000;aspect-ratio:16/9;
+    transition:.2s;
+  }
+  .shot:hover{border-color:var(--orange);transform:translateY(-3px);
+    box-shadow:0 14px 28px -20px rgba(2,48,72,0.5);}
+  .shot img{width:100%;height:100%;object-fit:cover;display:block;
+    transition:transform .35s ease;}
+  .shot:hover img{transform:scale(1.05);}
+  .shot .scap{
+    position:absolute;left:0;right:0;bottom:0;
+    padding:18px 12px 9px;
+    background:linear-gradient(transparent,rgba(2,48,72,0.88));
+    font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700;
+    letter-spacing:.05em;text-transform:uppercase;color:#fff;
+  }
+  .shot .szoom{
+    position:absolute;top:9px;right:9px;width:26px;height:26px;border-radius:7px;
+    background:rgba(2,48,72,0.7);display:flex;align-items:center;justify-content:center;
+    opacity:0;transition:.2s;
+  }
+  .shot:hover .szoom{opacity:1;}
+  .shot .szoom svg{width:14px;height:14px;color:#fff;}
+
+  /* ---- LIGHTBOX ---- */
+  .lightbox{
+    position:fixed;inset:0;z-index:5000;display:none;
+    background:rgba(2,20,32,0.94);
+    align-items:center;justify-content:center;padding:40px;
+  }
+  .lightbox.open{display:flex;}
+  .lightbox img{
+    max-width:94vw;max-height:82vh;border-radius:10px;
+    box-shadow:0 30px 80px rgba(0,0,0,0.6);
+  }
+  .lb-close{
+    position:absolute;top:22px;right:26px;width:42px;height:42px;
+    border:0;border-radius:50%;background:var(--orange);color:#fff;cursor:pointer;
+    font-size:22px;line-height:1;display:flex;align-items:center;justify-content:center;
+  }
+  .lb-close:hover{background:var(--orange-dk);}
+  .lb-cap{
+    position:absolute;bottom:26px;left:50%;transform:translateX(-50%);
+    font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;
+    letter-spacing:.08em;text-transform:uppercase;color:#9fbac8;
+  }
+  .lb-nav{
+    position:absolute;top:50%;transform:translateY(-50%);
+    width:48px;height:48px;border:0;border-radius:50%;
+    background:rgba(255,255,255,0.1);color:#fff;cursor:pointer;
+    font-size:24px;display:flex;align-items:center;justify-content:center;
+  }
+  .lb-nav:hover{background:var(--orange);}
+  .lb-prev{left:26px;} .lb-next{right:26px;}
+  @media(max-width:560px){.lb-nav{width:38px;height:38px;}.lb-prev{left:10px;}.lb-next{right:10px;}}
+
+  .asset{
+    display:flex;align-items:center;gap:16px;
+    background:var(--card);border:1px solid var(--line);border-radius:11px;
+    padding:16px 20px;transition:.2s;
+  }
+  .asset:hover{border-color:var(--orange);}
+  .asset .aico{
+    flex:none;width:40px;height:40px;border-radius:9px;
+    background:rgba(2,48,72,0.06);display:flex;align-items:center;justify-content:center;
+  }
+  .asset .aico svg{width:21px;height:21px;color:var(--navy);}
+  .asset .ainfo{flex:1;min-width:0;}
+  .asset .an{font-family:'Mada',system-ui,sans-serif;font-weight:600;font-size:1.04rem;color:var(--navy);}
+  .asset .ad{font-size:.9rem;color:var(--ink-soft);}
+  .asset .abtn{
+    flex:none;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;
+    letter-spacing:.05em;text-transform:uppercase;
+    padding:9px 16px;border-radius:8px;transition:.2s;white-space:nowrap;
+  }
+  .abtn-orange{background:var(--orange);color:#fff;}
+  .abtn-orange:hover{background:var(--orange-dk);}
+  .abtn-navy{background:transparent;color:var(--navy);border:1px solid var(--navy);}
+  .abtn-navy:hover{background:var(--navy);color:#fff;}
+  .note{
+    margin-top:16px;font-size:.92rem;color:var(--ink-soft);
+    background:var(--paper-2);border:1px solid var(--line);border-radius:10px;
+    padding:14px 18px;
+  }
+  .note strong{color:var(--navy);}
+
+  /* ---- CONTACT ---- */
+  #contact{
+    background:radial-gradient(ellipse at 50% 130%,rgba(234,107,52,0.13),transparent 60%),var(--paper);
+  }
+  .contact-grid{
+    display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px;
+  }
+  @media(max-width:620px){.contact-grid{grid-template-columns:1fr;}}
+  .ccard{
+    background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:22px 24px;
+  }
+  .ccard .cl{
+    font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:700;
+    letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:8px;
+  }
+  .ccard .cv{font-size:1.08rem;color:var(--navy);font-weight:500;}
+  .ccard .cv a{color:var(--orange);}
+  .ccard .cv a:hover{text-decoration:underline;}
+  .social-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px;}
+  .social-row a{
+    display:flex;align-items:center;gap:9px;
+    font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;
+    letter-spacing:.05em;text-transform:uppercase;color:var(--navy);
+    background:var(--card);border:1px solid var(--line);
+    padding:11px 17px;border-radius:9px;transition:.2s;
+  }
+  .social-row a:hover{border-color:var(--orange);color:var(--orange);transform:translateY(-2px);}
+  .social-row svg{width:16px;height:16px;}
+
+  /* ---- FOOTER ---- */
+  footer{background:var(--navy);color:#cfe0e8;padding:38px 0 32px;}
+  .foot-in{
+    display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:18px;
+  }
+  .foot-brand{display:flex;align-items:center;gap:10px;}
+  .foot-brand img{width:34px;height:auto;}
+  .foot-brand .fb-name{font-family:'Mada',system-ui,sans-serif;font-weight:700;font-size:17px;color:#fff;}
+  .foot-brand .fb-name b{color:var(--orange);}
+  .foot-in .fmeta{
+    font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.06em;
+    text-transform:uppercase;color:#7d9bab;
+  }
+  .foot-in .fmeta a{color:#9fbac8;}
+  .foot-in .fmeta a:hover{color:var(--orange);}
+
+  /* ---- LANGUAGE SWITCHER ---- */
+  .nav-right{display:flex;align-items:center;gap:22px;}
+  .lang-switch{display:flex;gap:2px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:3px;}
+  .lang-switch a{font-size:12px;font-weight:500;color:var(--ink-soft);padding:4px 9px;border-radius:6px;white-space:nowrap;transition:.2s;}
+  .lang-switch a:hover{color:var(--orange);}
+  .lang-switch a[aria-current="page"]{background:var(--navy);color:#fff;}
+  @media(max-width:560px){
+    nav{padding:12px 16px;}
+    .brand-name{display:none;}
+    .nav-right{gap:10px;}
+    .lang-switch a{padding:4px 6px;font-size:11px;}
+  }
+
+  /* ---- FACT SUB-LINE ---- */
+  .fact .fsub{font-size:.9rem;color:var(--orange);font-weight:500;margin-top:2px;}
+
+  /* ---- KEY ART ---- */
+  .art-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin-top:8px;}
+  .art{
+    display:flex;flex-direction:column;background:var(--card);
+    border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:.2s;
+  }
+  .art:hover{border-color:var(--orange);transform:translateY(-2px);}
+  .art .athumb{
+    display:flex;align-items:center;justify-content:center;
+    aspect-ratio:16/11;background:var(--navy);padding:12px;overflow:hidden;
+  }
+  .art .athumb img{width:100%;height:100%;object-fit:contain;display:block;}
+  .art .ameta{padding:14px 16px 16px;display:flex;flex-direction:column;gap:2px;flex:1;}
+  .art .an{font-family:'Mada',system-ui,sans-serif;font-weight:600;font-size:1rem;color:var(--navy);line-height:1.3;}
+  .art .asz{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--ink-soft);margin-bottom:10px;}
+  .art .abtn{
+    margin-top:auto;align-self:flex-start;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;
+    letter-spacing:.05em;text-transform:uppercase;padding:8px 14px;border-radius:8px;transition:.2s;white-space:nowrap;
+  }
+
+  /* ---- CJK TYPE ---- */
+  html:lang(ja) body{font-family:'Outfit','Hiragino Kaku Gothic ProN','Hiragino Sans','Yu Gothic UI','Meiryo','Noto Sans JP',system-ui,sans-serif;}
+  html:lang(ko) body{font-family:'Outfit','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',system-ui,sans-serif;}
+  html:lang(zh-CN) body{font-family:'Outfit','PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif;}
+  html:lang(ja) h1,html:lang(ja) h2,html:lang(ja) h3,html:lang(ja) h4,
+  html:lang(ko) h1,html:lang(ko) h2,html:lang(ko) h3,html:lang(ko) h4,
+  html:lang(zh-CN) h1,html:lang(zh-CN) h2,html:lang(zh-CN) h3,html:lang(zh-CN) h4{letter-spacing:0;word-break:keep-all;}
+  html:lang(ko) p{word-break:keep-all;}
+</style>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav>
+  <a class="brand" href="../index.html">
+    <img src="../assets/hexmap-mark.png" alt="HexMap Games">
+    <span class="brand-name">Hex<b>Map</b> Games</span>
+  </a>
+  <div class="nav-right">
+    <div class="nav-links">
+      <a href="#facts">游戏概况</a>
+      <a href="#key-art">主视觉</a>
+      <a href="#about">关于游戏</a>
+      <a href="#features">游戏特色</a>
+      <a href="#assets">素材</a>
+      <a class="nav-cta" href="#contact">联系我们</a>
+    </div>
+    <div class="lang-switch" role="navigation" aria-label="语言">
+      <a href="../presskit.html" hreflang="en" lang="en">EN</a>
+      <a href="../ja/presskit.html" hreflang="ja" lang="ja">日本語</a>
+      <a href="../ko/presskit.html" hreflang="ko" lang="ko">한국어</a>
+      <a href="../zh/presskit.html" hreflang="zh-CN" lang="zh-CN" aria-current="page">简体中文</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<header>
+  <div class="wrap">
+    <div class="kicker">新闻资料包</div>
+    <h1>Thieves Guild Master<br><em>媒体与新闻资源</em></h1>
+    <p class="hero-sub">这里汇集了媒体与内容创作者报道<strong>Thieves Guild Master</strong>所需的资料。本作是HexMap Games开发的一款回合制盗贼公会经营策略游戏。</p>
+    <div class="hero-meta">
+      <span class="chip hot">开发中</span>
+      <span class="chip">发售：2027年第一季度</span>
+      <span class="chip">免费试玩版：即将推出</span>
+      <span class="chip">PC（Windows、macOS、SteamOS / Linux）</span>
+      <span class="chip">策略／经营</span>
+    </div>
+  </div>
+</header>
+
+<!-- ===== FACT SHEET ===== -->
+<section id="facts">
+  <div class="wrap">
+    <div class="sec-tag">◆ 游戏概况</div>
+    <h2>基本信息</h2>
+    <div class="fact-grid">
+      <div class="fact"><div class="fk">游戏名称</div><div class="fv">Thieves Guild Master</div></div>
+      <div class="fact"><div class="fk">开发商与发行商</div><div class="fv">HexMap Games</div></div>
+      <div class="fact"><div class="fk">发售日期</div><div class="fv">2027年第一季度<div class="fsub">免费试玩版：即将推出</div></div></div>
+      <div class="fact"><div class="fk">平台</div><div class="fv">PC（Windows、macOS、SteamOS / Linux）</div></div>
+      <div class="fact"><div class="fk">类型</div><div class="fv">回合制策略 · 经营 · 独立</div></div>
+      <div class="fact"><div class="fk">玩家人数</div><div class="fv">单人</div></div>
+      <div class="fact"><div class="fk">支持语言</div><div class="fv">英语、法语、德语、西班牙语、日语、韩语、简体中文</div></div>
+      <div class="fact"><div class="fk">Steam页面</div><div class="fv"><a href="https://store.steampowered.com/app/4372150/" target="_blank" rel="noopener">store.steampowered.com →</a></div></div>
+      <div class="fact"><div class="fk">官方网站</div><div class="fv"><a href="https://www.hexmap.games" target="_blank" rel="noopener">www.hexmap.games</a></div></div>
+      <div class="fact"><div class="fk">价格</div><div class="fv">待定</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== KEY ART & STEAM CAPSULES ===== -->
+<section id="key-art">
+  <div class="wrap">
+    <div class="sec-tag">◆ 主视觉与Steam封面</div>
+    <h2>主视觉与Steam封面图</h2>
+    <p>可用作报道的头图。无Logo版本方便你放上自己的标题。所有语言版本的页面都使用相同的文件。</p>
+    <div class="art-grid">
+      <div class="art">
+        <div class="athumb"><img src="../assets/key-art/key-art-thumb.jpg" alt="主视觉（含Logo）" loading="lazy"></div>
+        <div class="ameta">
+          <div class="an">主视觉（含Logo）</div>
+          <div class="asz">PNG · 1232 × 706</div>
+          <a class="abtn abtn-orange" href="../assets/key-art/key-art.png" download>下载</a>
+        </div>
+      </div>
+      <div class="art">
+        <div class="athumb"><img src="../assets/key-art/key-art-no-logo-horizontal-thumb.jpg" alt="主视觉（无Logo，横版）" loading="lazy"></div>
+        <div class="ameta">
+          <div class="an">主视觉（无Logo，横版）</div>
+          <div class="asz">PNG · 1232 × 706</div>
+          <a class="abtn abtn-orange" href="../assets/key-art/key-art-no-logo-horizontal.png" download>下载</a>
+        </div>
+      </div>
+      <div class="art">
+        <div class="athumb"><img src="../assets/key-art/key-art-no-logo-vertical-thumb.jpg" alt="主视觉（无Logo，竖版）" loading="lazy"></div>
+        <div class="ameta">
+          <div class="an">主视觉（无Logo，竖版）</div>
+          <div class="asz">PNG · 748 × 896</div>
+          <a class="abtn abtn-orange" href="../assets/key-art/key-art-no-logo-vertical.png" download>下载</a>
+        </div>
+      </div>
+      <div class="art">
+        <div class="athumb"><img src="../assets/key-art/steam-header-capsule-thumb.jpg" alt="Steam页眉封面" loading="lazy"></div>
+        <div class="ameta">
+          <div class="an">Steam页眉封面</div>
+          <div class="asz">PNG · 920 × 430</div>
+          <a class="abtn abtn-orange" href="../assets/key-art/steam-header-capsule.png" download>下载</a>
+        </div>
+      </div>
+      <div class="art">
+        <div class="athumb"><img src="../assets/key-art/steam-small-capsule-thumb.jpg" alt="Steam小型封面" loading="lazy"></div>
+        <div class="ameta">
+          <div class="an">Steam小型封面</div>
+          <div class="asz">PNG · 462 × 174</div>
+          <a class="abtn abtn-orange" href="../assets/key-art/steam-small-capsule.png" download>下载</a>
+        </div>
+      </div>
+      <div class="art">
+        <div class="athumb"><img src="../assets/key-art/steam-vertical-capsule-thumb.jpg" alt="Steam竖版封面" loading="lazy"></div>
+        <div class="ameta">
+          <div class="an">Steam竖版封面</div>
+          <div class="asz">PNG · 748 × 896</div>
+          <a class="abtn abtn-orange" href="../assets/key-art/steam-vertical-capsule.png" download>下载</a>
+        </div>
+      </div>
+      <div class="art">
+        <div class="athumb"><img src="../assets/key-art/steam-library-capsule-thumb.jpg" alt="Steam库封面" loading="lazy"></div>
+        <div class="ameta">
+          <div class="an">Steam库封面</div>
+          <div class="asz">PNG · 600 × 900</div>
+          <a class="abtn abtn-orange" href="../assets/key-art/steam-library-capsule.png" download>下载</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT THE GAME ===== -->
+<section id="about">
+  <div class="wrap">
+    <div class="sec-tag">◆ 关于游戏</div>
+    <h2>执掌公会，夺下全城。</h2>
+
+    <div class="desc-block">
+      <div class="dl">简短介绍</div>
+      <p>Thieves Guild Master是一款回合制公会经营策略游戏。在中世纪奇幻城市阿拉希亚经营一个盗贼公会，这里有工于心计的贵族、勤劳的平民和相互敌对的团伙。招募盗贼，接下高风险委托，一回合一回合地稳步扩张你的暗影帝国。</p>
+    </div>
+
+    <div class="desc-block">
+      <div class="dl">完整介绍</div>
+      <p>你就是盗贼公会的会长。你手里只有寥寥几个无赖、一堆债务、一间寒酸的办公室，以及桌上几份简单的委托。每份委托都是精打细算的冒险。研究委托要求，权衡回报与危险，派出合适的班底。派的盗贼太多会引人注目，派得太少他们就回不来了。</p>
+      <p>从零打造你的公会：招募职业、技能和性格各不相同的盗贼，训练他们的能力，为他们装备魔法物品，并管理他们的忠诚、士气与风声。赢得城中重要人物的信任，就能为公会大厅解锁新房间：训练场、铁匠铺、酒馆、医务室，甚至奥术书房。</p>
+      <p>然后，征服阿拉希亚。城市划分为八个城区和数十块地盘，从巨大城墙外无法无天的外环区，到议会山上贵族聚居的奥拉辛区。侦察地盘，通过委托积累影响力，夺取地盘，建立营生，为扩张提供资金。与此同时，称霸一方的犯罪集团蒙面秃鹫帮会拼尽全力，把你的公会扼杀在萌芽之中。</p>
+      <p>三大派系左右着这座城市：贵族、平民和蒙面秃鹫帮。每一份委托、每一个决定，都会改变其中的平衡。</p>
+    </div>
+
+    <div class="desc-block">
+      <div class="dl">一句话介绍</div>
+      <p style="font-family:'Mada',system-ui,sans-serif;font-size:1.15rem;font-style:italic;color:var(--navy);">一款回合制盗贼公会经营游戏：接委托、组班底，用你的影响力涂满中世纪城市地图。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== KEY FEATURES ===== -->
+<section id="features">
+  <div class="wrap">
+    <div class="sec-tag">◆ 游戏特色</div>
+    <h2>核心玩法</h2>
+    <div class="feat-grid">
+      <div class="feat">
+        <div class="fhx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h12l4 4v12H4z"/><path d="M8 11h8M8 15h6"/></svg></div>
+        <h4>精打细算的冒险委托</h4>
+        <p>窃取、破坏、谍报、走私等数十种委托类型。所需技能在花费人情之前不会显示，但委托描述中藏着线索，留给细心的会长。</p>
+      </div>
+      <div class="feat">
+        <div class="fhx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="8" r="3"/><circle cx="16" cy="11" r="2.4"/><path d="M3 20c0-3.3 2.7-5 6-5s6 1.7 6 5M14 20c0-2 1-3.5 3-3.5s4 1 4 3.5"/></svg></div>
+        <h4>组建个性班底</h4>
+        <p>招募不同职业的盗贼，每人都有独特的技能、特质与性格。在他们成长的过程中训练他们、为他们配备装备，并管理忠诚、士气与风声。</p>
+      </div>
+      <div class="feat">
+        <div class="fhx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18M3 8l9-5 9 5M5 8v9a7 4 0 0 0 14 0V8"/></svg></div>
+        <h4>公会总部与天赋</h4>
+        <p>解锁与城中关键NPC相连的房间来扩建总部，并通过招募顾问发展公会天赋树。</p>
+      </div>
+      <div class="feat">
+        <div class="fhx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 L21 7 L21 17 L12 22 L3 17 L3 7 Z"/><path d="M12 8l4.6 2.6v5L12 18l-4.6-2.6v-5z"/></svg></div>
+        <h4>城市地图征服</h4>
+        <p>在八个城区、数十块地盘中侦察、扩张影响力并夺取地盘。建立营生，夺取垄断加成，把地图涂成你的颜色。</p>
+      </div>
+      <div class="feat">
+        <div class="fhx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg></div>
+        <h4>三大派系政治</h4>
+        <p>贵族、平民和蒙面秃鹫帮各自把城市拉向不同的方向。每一份委托和选择都会改变平衡，带来实实在在的后果。</p>
+      </div>
+      <div class="feat">
+        <div class="fhx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+        <h4>会长出身</h4>
+        <p>选择一种改写游戏规则的出身。每种出身都有独特的天赋、限制与重玩价值，有些还被过去的幽灵纠缠。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== STUDIO ===== -->
+<section id="studio">
+  <div class="wrap">
+    <div class="sec-tag">◆ 工作室</div>
+    <h2>关于HexMap Games</h2>
+    <p class="lead">HexMap Games是一家小型独立工作室，专注于打造世界观深厚、耐玩度高的回合制策略与经营游戏。</p>
+    <p>团队成员曾在大型工作室主导并推出过十多款中大型作品。在为大公司开发了十余年的长线运营游戏之后，作为一生钟爱策略游戏和桌游的玩家，团队选择离开，去做自己真正想玩的游戏。每一个决定都经过真心热爱这一类型的人之手。六角格地图是桌游与策略游戏画面交汇的地方，工作室也因此得名。</p>
+
+    <div class="pullquote" style="margin-top:24px;">
+      <div class="phex"></div>
+      <div class="pq-text">“我们的目标，是做出让你在午夜说出<span class="hl">‘再来一回合’</span>，然后又让你继续玩上四个小时的游戏。”</div>
+      <div class="pq-by">— HexMap Games</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ASSETS ===== -->
+<section id="assets">
+  <div class="wrap">
+    <div class="sec-tag">◆ 媒体素材</div>
+    <h2>截图、Logo与媒体</h2>
+    <p>报道Thieves Guild Master所需的素材都在这里。点击任意截图即可查看原图。</p>
+
+    <div class="dl-all" style="margin-top:22px;">
+      <div class="dhex"></div>
+      <a class="dico" href="../assets/press-assets-zh.zip" download aria-label="下载完整新闻资料包ZIP">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12M7 11l5 5 5-5M4 19h16"/></svg>
+      </a>
+      <div class="dinfo">
+        <div class="dt">下载完整新闻资料包</div>
+        <div class="dd">9张4K截图（简体中文界面）、主视觉、Steam封面图及全部Logo，打包为一个ZIP。</div>
+      </div>
+      <a class="abtn abtn-orange" href="../assets/press-assets-zh.zip" download>下载ZIP</a>
+    </div>
+
+    <h3 style="margin-top:6px;">截图</h3>
+    <div class="shots">
+      <div class="shot" data-full="../assets/screenshots/zh/guild-office.jpg" data-cap="公会办公室：总部的中枢">
+        <img src="../assets/screenshots/zh/guild-office-thumb.jpg" alt="公会办公室界面" loading="lazy">
+        <div class="szoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div>
+        <div class="scap">公会办公室</div>
+      </div>
+      <div class="shot" data-full="../assets/screenshots/zh/guild-members.jpg" data-cap="公会成员：管理盗贼的忠诚与装备">
+        <img src="../assets/screenshots/zh/guild-members-thumb.jpg" alt="公会成员界面" loading="lazy">
+        <div class="szoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div>
+        <div class="scap">公会成员</div>
+      </div>
+      <div class="shot" data-full="../assets/screenshots/zh/available-contracts.jpg" data-cap="可接的新委托：派出合适的班底">
+        <img src="../assets/screenshots/zh/available-contracts-thumb.jpg" alt="可接的新委托界面" loading="lazy">
+        <div class="szoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div>
+        <div class="scap">可接的新委托</div>
+      </div>
+      <div class="shot" data-full="../assets/screenshots/zh/city-map.jpg" data-cap="城市地图：把影响力扩展到整个阿拉希亚">
+        <img src="../assets/screenshots/zh/city-map-thumb.jpg" alt="城市地图界面" loading="lazy">
+        <div class="szoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div>
+        <div class="scap">城市地图</div>
+      </div>
+      <div class="shot" data-full="../assets/screenshots/zh/guild-perks.jpg" data-cap="公会天赋：通过顾问解锁天赋树">
+        <img src="../assets/screenshots/zh/guild-perks-thumb.jpg" alt="公会天赋界面" loading="lazy">
+        <div class="szoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div>
+        <div class="scap">公会天赋</div>
+      </div>
+      <div class="shot" data-full="../assets/screenshots/zh/guild-headquarters.jpg" data-cap="公会总部：班底云集、不断扩张的据点">
+        <img src="../assets/screenshots/zh/guild-headquarters-thumb.jpg" alt="公会总部全景" loading="lazy">
+        <div class="szoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div>
+        <div class="scap">公会总部</div>
+      </div>
+      <div class="shot" data-full="../assets/screenshots/zh/noble-estate.jpg" data-cap="贵族庄园：与雇用你公会的委托人会面">
+        <img src="../assets/screenshots/zh/noble-estate-thumb.jpg" alt="贵族庄园场景" loading="lazy">
+        <div class="szoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div>
+        <div class="scap">贵族庄园</div>
+      </div>
+      <div class="shot" data-full="../assets/screenshots/zh/encounter.jpg" data-cap="遭遇：盗贼遇上麻烦时，掷骰定胜负">
+        <img src="../assets/screenshots/zh/encounter-thumb.jpg" alt="遭遇场景" loading="lazy">
+        <div class="szoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div>
+        <div class="scap">遭遇</div>
+      </div>
+      <div class="shot" data-full="../assets/screenshots/zh/contract-resolution.jpg" data-cap="委托执行：看你的班底干成这一票">
+        <img src="../assets/screenshots/zh/contract-resolution-thumb.jpg" alt="委托执行场景" loading="lazy">
+        <div class="szoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></div>
+        <div class="scap">委托执行</div>
+      </div>
+    </div>
+
+    <h3>Logo与品牌</h3>
+    <div class="asset-list">
+      <div class="asset">
+        <div class="aico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7l9-4 9 4-9 4z"/><path d="M3 7v8l9 4 9-4V7"/></svg></div>
+        <div class="ainfo">
+          <div class="an">Thieves Guild Master：游戏Logo（PNG）</div>
+          <div class="ad">官方像素风游戏标题Logo，透明背景。</div>
+        </div>
+        <a class="abtn abtn-orange" href="../assets/tgm-logo.png" download>下载</a>
+      </div>
+      <div class="asset">
+        <div class="aico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 L21 7 L21 17 L12 22 L3 17 L3 7 Z"/></svg></div>
+        <div class="ainfo">
+          <div class="an">HexMap Games：Logo，浅色版（PNG）</div>
+          <div class="ad">带文字标的完整工作室Logo，白色背景。</div>
+        </div>
+        <a class="abtn abtn-orange" href="../assets/hexmap-logo.png" download>下载</a>
+      </div>
+      <div class="asset">
+        <div class="aico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 L21 7 L21 17 L12 22 L3 17 L3 7 Z"/></svg></div>
+        <div class="ainfo">
+          <div class="an">HexMap Games：Logo，深色版（PNG）</div>
+          <div class="ad">带文字标的完整工作室Logo，透明背景。</div>
+        </div>
+        <a class="abtn abtn-orange" href="../assets/HexMap-logo-white.png" download>下载</a>
+      </div>
+      <div class="asset">
+        <div class="aico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 L21 7 L21 17 L12 22 L3 17 L3 7 Z"/><path d="M12 8l4.6 2.6v5L12 18l-4.6-2.6v-5z"/></svg></div>
+        <div class="ainfo">
+          <div class="an">HexMap Games：六角标志（PNG）</div>
+          <div class="ad">仅含图形的六角组合标志，透明背景。</div>
+        </div>
+        <a class="abtn abtn-orange" href="../assets/hexmap-mark.png" download>下载</a>
+      </div>
+      <div class="asset">
+        <div class="aico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h14v16l-7-4-7 4z"/></svg></div>
+        <div class="ainfo">
+          <div class="an">Steam商店页面</div>
+          <div class="ad">在Steam上查看官方封面图、截图和游戏视频。</div>
+        </div>
+        <a class="abtn abtn-navy" href="https://store.steampowered.com/app/4372150/" target="_blank" rel="noopener">打开Steam ↗</a>
+      </div>
+      <div class="asset">
+        <div class="aico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 7.2a3 3 0 0 0-2.1-2.1C19.5 4.5 12 4.5 12 4.5s-7.5 0-9.4.6A3 3 0 0 0 .5 7.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-4.8ZM9.6 15.6V8.4l6.2 3.6-6.2 3.6Z"/></svg></div>
+        <div class="ainfo">
+          <div class="an">预告片与实机视频</div>
+          <div class="ad">在HexMap Games的YouTube频道观看最新影像。</div>
+        </div>
+        <a class="abtn abtn-navy" href="https://www.youtube.com/@HexMapGames" target="_blank" rel="noopener">打开YouTube ↗</a>
+      </div>
+    </div>
+    <div class="note">
+      <strong>内容创作授权：</strong> 欢迎内容创作者！你可以制作并分享包含本游戏的视频、直播或截图，包括在已开通收益的频道，或YouTube、Twitch、TikTok、Line等平台上发布。
+    </div>
+  </div>
+</section>
+
+<!-- ===== LIGHTBOX ===== -->
+<div class="lightbox" id="lightbox">
+  <button class="lb-close" id="lbClose" aria-label="关闭">&times;</button>
+  <button class="lb-nav lb-prev" id="lbPrev" aria-label="上一张">&#8249;</button>
+  <img id="lbImg" src="" alt="">
+  <button class="lb-nav lb-next" id="lbNext" aria-label="下一张">&#8250;</button>
+  <div class="lb-cap" id="lbCap"></div>
+</div>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-tag">◆ 联系我们</div>
+    <h2>取得联系</h2>
+    <p>如需采访、评测激活码或任何媒体咨询，请直接联系工作室。</p>
+    <div class="contact-grid">
+      <div class="ccard">
+        <div class="cl">媒体与新闻</div>
+        <div class="cv"><a href="mailto:press@hexmapgames.com">press@hexmapgames.com</a></div>
+      </div>
+      <div class="ccard">
+        <div class="cl">一般咨询</div>
+        <div class="cv"><a href="mailto:hello@hexmapgames.com">hello@hexmapgames.com</a></div>
+      </div>
+      <div class="ccard">
+        <div class="cl">工作室</div>
+        <div class="cv">HexMap Games</div>
+      </div>
+      <div class="ccard">
+        <div class="cl">官方网站</div>
+        <div class="cv"><a href="https://www.hexmap.games" target="_blank" rel="noopener">www.hexmap.games</a></div>
+      </div>
+    </div>
+    <div class="social-row">
+      <a href="https://store.steampowered.com/app/4372150/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.98 2A10 10 0 0 0 2.06 11l5.34 2.2a2.83 2.83 0 0 1 1.6-.5h.14l2.37-3.44v-.05a3.78 3.78 0 1 1 3.78 3.78h-.09l-3.39 2.42v.12a2.84 2.84 0 0 1-5.65.42L2.36 14A10 10 0 1 0 11.98 2Zm-3.7 15.18-1.22-.5a2.13 2.13 0 0 0 3.92-.18 2.13 2.13 0 0 0-2.7-2.78l1.26.52a1.57 1.57 0 1 1-1.26 2.92Zm9.97-7.66a2.52 2.52 0 1 0-2.52 2.52 2.52 2.52 0 0 0 2.52-2.52Zm-4.4 0a1.9 1.9 0 1 1 1.9 1.89 1.9 1.9 0 0 1-1.9-1.89Z"/></svg>
+        Steam
+      </a>
+      <a href="https://x.com/tgm_hexmap" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-6.9 7.9L23 22h-6.4l-5-6.5L5.8 22H2.7l7.4-8.4L1.5 2H8l4.5 6 5.4-6Zm-1.1 18h1.7L7.3 3.8H5.5L17.8 20Z"/></svg>
+        X / Twitter
+      </a>
+      <a href="https://www.youtube.com/@HexMapGames" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 7.2a3 3 0 0 0-2.1-2.1C19.5 4.5 12 4.5 12 4.5s-7.5 0-9.4.6A3 3 0 0 0 .5 7.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-4.8ZM9.6 15.6V8.4l6.2 3.6-6.2 3.6Z"/></svg>
+        YouTube
+      </a>
+      <a href="https://discord.gg/JzdPgnDEnr" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.2.5a18 18 0 0 1 4.3 1.4 16.6 16.6 0 0 0-14.9 0A18.2 18.2 0 0 1 8.9 3.5L8.6 3a19.7 19.7 0 0 0-4.9 1.4C.6 9 0 13.5.3 17.9a19.9 19.9 0 0 0 6 3l.8-1.3a13 13 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4a12.7 12.7 0 0 1-2 1l.8 1.3a19.8 19.8 0 0 0 6-3c.5-5.2-.7-9.6-3.5-13.5ZM8.3 15.3c-1.2 0-2.1-1.1-2.1-2.4 0-1.3.9-2.4 2.1-2.4s2.2 1.1 2.1 2.4c0 1.3-.9 2.4-2.1 2.4Zm7.4 0c-1.2 0-2.1-1.1-2.1-2.4 0-1.3.9-2.4 2.1-2.4s2.2 1.1 2.1 2.4c0 1.3-.9 2.4-2.1 2.4Z"/></svg>
+        Discord
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="wrap">
+    <div class="foot-in">
+      <a class="foot-brand" href="../index.html">
+        <img src="../assets/hexmap-mark.png" alt="HexMap Games">
+        <span class="fb-name">Hex<b>Map</b> Games</span>
+      </a>
+      <span class="fmeta">
+        © 2026 HexMap Games · Thieves Guild Master™是HexMap Games的商标 ·
+        <a href="../index.html">返回网站</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // ---- screenshot lightbox ----
+  const shots=[...document.querySelectorAll('.shot')];
+  const lb=document.getElementById('lightbox');
+  const lbImg=document.getElementById('lbImg');
+  const lbCap=document.getElementById('lbCap');
+  let idx=0;
+
+  function show(i){
+    idx=(i+shots.length)%shots.length;
+    const s=shots[idx];
+    lbImg.src=s.dataset.full;
+    lbImg.alt=s.dataset.cap;
+    lbCap.textContent=s.dataset.cap.replace(/&amp;/g,'&');
+  }
+  function openLb(i){ show(i); lb.classList.add('open'); document.body.style.overflow='hidden'; }
+  function closeLb(){ lb.classList.remove('open'); document.body.style.overflow=''; }
+
+  shots.forEach((s,i)=>s.addEventListener('click',()=>openLb(i)));
+  document.getElementById('lbClose').addEventListener('click',closeLb);
+  document.getElementById('lbPrev').addEventListener('click',e=>{e.stopPropagation();show(idx-1);});
+  document.getElementById('lbNext').addEventListener('click',e=>{e.stopPropagation();show(idx+1);});
+  lb.addEventListener('click',e=>{ if(e.target===lb) closeLb(); });
+  document.addEventListener('keydown',e=>{
+    if(!lb.classList.contains('open')) return;
+    if(e.key==='Escape') closeLb();
+    if(e.key==='ArrowLeft') show(idx-1);
+    if(e.key==='ArrowRight') show(idx+1);
+  });
+</script>
+
+</body>
+</html>
