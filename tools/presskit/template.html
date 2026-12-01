@@ -33,10 +33,10 @@
   <div class="nav-right">
     <div class="nav-links">
       <a href="#facts">{{nav_facts}}</a>
-      <a href="#key-art">{{nav_key_art}}</a>
       <a href="#about">{{nav_about}}</a>
       <a href="#features">{{nav_features}}</a>
       <a href="#assets">{{nav_assets}}</a>
+      <a href="#key-art">{{nav_key_art}}</a>
       <a class="nav-cta" href="#contact">{{nav_contact}}</a>
     </div>
     <div class="lang-switch" role="navigation" aria-label="{{lang_switch_label}}">
@@ -77,18 +77,6 @@
       <div class="fact"><div class="fk">{{fk_steam}}</div><div class="fv"><a href="https://store.steampowered.com/app/4372150/" target="_blank" rel="noopener">store.steampowered.com →</a></div></div>
       <div class="fact"><div class="fk">{{fk_website}}</div><div class="fv"><a href="https://www.hexmap.games" target="_blank" rel="noopener">www.hexmap.games</a></div></div>
       <div class="fact"><div class="fk">{{fk_price}}</div><div class="fv">{{fv_price}}</div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== KEY ART & STEAM CAPSULES ===== -->
-<section id="key-art">
-  <div class="wrap">
-    <div class="sec-tag">◆ {{keyart_tag}}</div>
-    <h2>{{keyart_h2}}</h2>
-    <p>{{keyart_intro}}</p>
-    <div class="art-grid">
-{{key_art_items}}
     </div>
   </div>
 </section>
@@ -217,6 +205,11 @@
         </div>
         <a class="abtn abtn-navy" href="https://www.youtube.com/@HexMapGames" target="_blank" rel="noopener">{{video_button}}</a>
       </div>
+    </div>
+    <h3 id="key-art">{{keyart_h2}}</h3>
+    <p>{{keyart_intro}}</p>
+    <div class="art-grid">
+{{key_art_items}}
     </div>
     <div class="note">
       <strong>{{coverage_label}}</strong> {{coverage_text}}

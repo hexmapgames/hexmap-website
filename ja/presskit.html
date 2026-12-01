@@ -380,6 +380,7 @@
   .fact .fsub{font-size:.9rem;color:var(--orange);font-weight:500;margin-top:2px;}
 
   /* ---- KEY ART ---- */
+  #key-art{scroll-margin-top:84px;}
   .art-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin-top:8px;}
   .art{
     display:flex;flex-direction:column;background:var(--card);
@@ -420,10 +421,10 @@
   <div class="nav-right">
     <div class="nav-links">
       <a href="#facts">ファクトシート</a>
-      <a href="#key-art">キーアート</a>
       <a href="#about">ゲーム概要</a>
       <a href="#features">特徴</a>
       <a href="#assets">素材</a>
+      <a href="#key-art">キーアート</a>
       <a class="nav-cta" href="#contact">お問い合わせ</a>
     </div>
     <div class="lang-switch" role="navigation" aria-label="言語">
@@ -467,73 +468,6 @@
       <div class="fact"><div class="fk">Steamストアページ</div><div class="fv"><a href="https://store.steampowered.com/app/4372150/" target="_blank" rel="noopener">store.steampowered.com →</a></div></div>
       <div class="fact"><div class="fk">ウェブサイト</div><div class="fv"><a href="https://www.hexmap.games" target="_blank" rel="noopener">www.hexmap.games</a></div></div>
       <div class="fact"><div class="fk">価格</div><div class="fv">未定</div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== KEY ART & STEAM CAPSULES ===== -->
-<section id="key-art">
-  <div class="wrap">
-    <div class="sec-tag">◆ キーアート＆Steamカプセル</div>
-    <h2>キーアートとSteamカプセル画像</h2>
-    <p>記事のヘッダー画像としてご利用ください。ロゴなし版には、見出しを自由に重ねられます。これらのファイルは全言語版のページで共通です。</p>
-    <div class="art-grid">
-      <div class="art">
-        <div class="athumb"><img src="../assets/key-art/key-art-thumb.jpg" alt="キーアート（ロゴあり）" loading="lazy"></div>
-        <div class="ameta">
-          <div class="an">キーアート（ロゴあり）</div>
-          <div class="asz">PNG · 1232 × 706</div>
-          <a class="abtn abtn-orange" href="../assets/key-art/key-art.png" download>ダウンロード</a>
-        </div>
-      </div>
-      <div class="art">
-        <div class="athumb"><img src="../assets/key-art/key-art-no-logo-horizontal-thumb.jpg" alt="キーアート（ロゴなし・横長）" loading="lazy"></div>
-        <div class="ameta">
-          <div class="an">キーアート（ロゴなし・横長）</div>
-          <div class="asz">PNG · 1232 × 706</div>
-          <a class="abtn abtn-orange" href="../assets/key-art/key-art-no-logo-horizontal.png" download>ダウンロード</a>
-        </div>
-      </div>
-      <div class="art">
-        <div class="athumb"><img src="../assets/key-art/key-art-no-logo-vertical-thumb.jpg" alt="キーアート（ロゴなし・縦長）" loading="lazy"></div>
-        <div class="ameta">
-          <div class="an">キーアート（ロゴなし・縦長）</div>
-          <div class="asz">PNG · 748 × 896</div>
-          <a class="abtn abtn-orange" href="../assets/key-art/key-art-no-logo-vertical.png" download>ダウンロード</a>
-        </div>
-      </div>
-      <div class="art">
-        <div class="athumb"><img src="../assets/key-art/steam-header-capsule-thumb.jpg" alt="Steamヘッダーカプセル" loading="lazy"></div>
-        <div class="ameta">
-          <div class="an">Steamヘッダーカプセル</div>
-          <div class="asz">PNG · 920 × 430</div>
-          <a class="abtn abtn-orange" href="../assets/key-art/steam-header-capsule.png" download>ダウンロード</a>
-        </div>
-      </div>
-      <div class="art">
-        <div class="athumb"><img src="../assets/key-art/steam-small-capsule-thumb.jpg" alt="Steamスモールカプセル" loading="lazy"></div>
-        <div class="ameta">
-          <div class="an">Steamスモールカプセル</div>
-          <div class="asz">PNG · 462 × 174</div>
-          <a class="abtn abtn-orange" href="../assets/key-art/steam-small-capsule.png" download>ダウンロード</a>
-        </div>
-      </div>
-      <div class="art">
-        <div class="athumb"><img src="../assets/key-art/steam-vertical-capsule-thumb.jpg" alt="Steamバーティカルカプセル" loading="lazy"></div>
-        <div class="ameta">
-          <div class="an">Steamバーティカルカプセル</div>
-          <div class="asz">PNG · 748 × 896</div>
-          <a class="abtn abtn-orange" href="../assets/key-art/steam-vertical-capsule.png" download>ダウンロード</a>
-        </div>
-      </div>
-      <div class="art">
-        <div class="athumb"><img src="../assets/key-art/steam-library-capsule-thumb.jpg" alt="Steamライブラリカプセル" loading="lazy"></div>
-        <div class="ameta">
-          <div class="an">Steamライブラリカプセル</div>
-          <div class="asz">PNG · 600 × 900</div>
-          <a class="abtn abtn-orange" href="../assets/key-art/steam-library-capsule.png" download>ダウンロード</a>
-        </div>
-      </div>
     </div>
   </div>
 </section>
@@ -737,6 +671,66 @@
           <div class="ad">HexMap GamesのYouTubeチャンネルで最新映像をご覧いただけます。</div>
         </div>
         <a class="abtn abtn-navy" href="https://www.youtube.com/@HexMapGames" target="_blank" rel="noopener">YouTubeを開く ↗</a>
+      </div>
+    </div>
+    <h3 id="key-art">キーアートとSteamカプセル画像</h3>
+    <p>記事のヘッダー画像としてご利用ください。ロゴなし版には、見出しを自由に重ねられます。これらのファイルは全言語版のページで共通です。</p>
+    <div class="art-grid">
+      <div class="art">
+        <div class="athumb"><img src="../assets/key-art/key-art-thumb.jpg" alt="キーアート（ロゴあり）" loading="lazy"></div>
+        <div class="ameta">
+          <div class="an">キーアート（ロゴあり）</div>
+          <div class="asz">PNG · 1232 × 706</div>
+          <a class="abtn abtn-orange" href="../assets/key-art/key-art.png" download>ダウンロード</a>
+        </div>
+      </div>
+      <div class="art">
+        <div class="athumb"><img src="../assets/key-art/key-art-no-logo-horizontal-thumb.jpg" alt="キーアート（ロゴなし・横長）" loading="lazy"></div>
+        <div class="ameta">
+          <div class="an">キーアート（ロゴなし・横長）</div>
+          <div class="asz">PNG · 1232 × 706</div>
+          <a class="abtn abtn-orange" href="../assets/key-art/key-art-no-logo-horizontal.png" download>ダウンロード</a>
+        </div>
+      </div>
+      <div class="art">
+        <div class="athumb"><img src="../assets/key-art/key-art-no-logo-vertical-thumb.jpg" alt="キーアート（ロゴなし・縦長）" loading="lazy"></div>
+        <div class="ameta">
+          <div class="an">キーアート（ロゴなし・縦長）</div>
+          <div class="asz">PNG · 748 × 896</div>
+          <a class="abtn abtn-orange" href="../assets/key-art/key-art-no-logo-vertical.png" download>ダウンロード</a>
+        </div>
+      </div>
+      <div class="art">
+        <div class="athumb"><img src="../assets/key-art/steam-header-capsule-thumb.jpg" alt="Steamヘッダーカプセル" loading="lazy"></div>
+        <div class="ameta">
+          <div class="an">Steamヘッダーカプセル</div>
+          <div class="asz">PNG · 920 × 430</div>
+          <a class="abtn abtn-orange" href="../assets/key-art/steam-header-capsule.png" download>ダウンロード</a>
+        </div>
+      </div>
+      <div class="art">
+        <div class="athumb"><img src="../assets/key-art/steam-small-capsule-thumb.jpg" alt="Steamスモールカプセル" loading="lazy"></div>
+        <div class="ameta">
+          <div class="an">Steamスモールカプセル</div>
+          <div class="asz">PNG · 462 × 174</div>
+          <a class="abtn abtn-orange" href="../assets/key-art/steam-small-capsule.png" download>ダウンロード</a>
+        </div>
+      </div>
+      <div class="art">
+        <div class="athumb"><img src="../assets/key-art/steam-vertical-capsule-thumb.jpg" alt="Steamバーティカルカプセル" loading="lazy"></div>
+        <div class="ameta">
+          <div class="an">Steamバーティカルカプセル</div>
+          <div class="asz">PNG · 748 × 896</div>
+          <a class="abtn abtn-orange" href="../assets/key-art/steam-vertical-capsule.png" download>ダウンロード</a>
+        </div>
+      </div>
+      <div class="art">
+        <div class="athumb"><img src="../assets/key-art/steam-library-capsule-thumb.jpg" alt="Steamライブラリカプセル" loading="lazy"></div>
+        <div class="ameta">
+          <div class="an">Steamライブラリカプセル</div>
+          <div class="asz">PNG · 600 × 900</div>
+          <a class="abtn abtn-orange" href="../assets/key-art/steam-library-capsule.png" download>ダウンロード</a>
+        </div>
       </div>
     </div>
     <div class="note">

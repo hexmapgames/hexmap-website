@@ -380,6 +380,7 @@
   .fact .fsub{font-size:.9rem;color:var(--orange);font-weight:500;margin-top:2px;}
 
   /* ---- KEY ART ---- */
+  #key-art{scroll-margin-top:84px;}
   .art-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin-top:8px;}
   .art{
     display:flex;flex-direction:column;background:var(--card);
@@ -420,10 +421,10 @@
   <div class="nav-right">
     <div class="nav-links">
       <a href="#facts">游戏概况</a>
-      <a href="#key-art">主视觉</a>
       <a href="#about">关于游戏</a>
       <a href="#features">游戏特色</a>
       <a href="#assets">素材</a>
+      <a href="#key-art">主视觉</a>
       <a class="nav-cta" href="#contact">联系我们</a>
     </div>
     <div class="lang-switch" role="navigation" aria-label="语言">
@@ -467,73 +468,6 @@
       <div class="fact"><div class="fk">Steam页面</div><div class="fv"><a href="https://store.steampowered.com/app/4372150/" target="_blank" rel="noopener">store.steampowered.com →</a></div></div>
       <div class="fact"><div class="fk">官方网站</div><div class="fv"><a href="https://www.hexmap.games" target="_blank" rel="noopener">www.hexmap.games</a></div></div>
       <div class="fact"><div class="fk">价格</div><div class="fv">待定</div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== KEY ART & STEAM CAPSULES ===== -->
-<section id="key-art">
-  <div class="wrap">
-    <div class="sec-tag">◆ 主视觉与Steam封面</div>
-    <h2>主视觉与Steam封面图</h2>
-    <p>可用作报道的头图。无Logo版本方便你放上自己的标题。所有语言版本的页面都使用相同的文件。</p>
-    <div class="art-grid">
-      <div class="art">
-        <div class="athumb"><img src="../assets/key-art/key-art-thumb.jpg" alt="主视觉（含Logo）" loading="lazy"></div>
-        <div class="ameta">
-          <div class="an">主视觉（含Logo）</div>
-          <div class="asz">PNG · 1232 × 706</div>
-          <a class="abtn abtn-orange" href="../assets/key-art/key-art.png" download>下载</a>
-        </div>
-      </div>
-      <div class="art">
-        <div class="athumb"><img src="../assets/key-art/key-art-no-logo-horizontal-thumb.jpg" alt="主视觉（无Logo，横版）" loading="lazy"></div>
-        <div class="ameta">
-          <div class="an">主视觉（无Logo，横版）</div>
-          <div class="asz">PNG · 1232 × 706</div>
-          <a class="abtn abtn-orange" href="../assets/key-art/key-art-no-logo-horizontal.png" download>下载</a>
-        </div>
-      </div>
-      <div class="art">
-        <div class="athumb"><img src="../assets/key-art/key-art-no-logo-vertical-thumb.jpg" alt="主视觉（无Logo，竖版）" loading="lazy"></div>
-        <div class="ameta">
-          <div class="an">主视觉（无Logo，竖版）</div>
-          <div class="asz">PNG · 748 × 896</div>
-          <a class="abtn abtn-orange" href="../assets/key-art/key-art-no-logo-vertical.png" download>下载</a>
-        </div>
-      </div>
-      <div class="art">
-        <div class="athumb"><img src="../assets/key-art/steam-header-capsule-thumb.jpg" alt="Steam页眉封面" loading="lazy"></div>
-        <div class="ameta">
-          <div class="an">Steam页眉封面</div>
-          <div class="asz">PNG · 920 × 430</div>
-          <a class="abtn abtn-orange" href="../assets/key-art/steam-header-capsule.png" download>下载</a>
-        </div>
-      </div>
-      <div class="art">
-        <div class="athumb"><img src="../assets/key-art/steam-small-capsule-thumb.jpg" alt="Steam小型封面" loading="lazy"></div>
-        <div class="ameta">
-          <div class="an">Steam小型封面</div>
-          <div class="asz">PNG · 462 × 174</div>
-          <a class="abtn abtn-orange" href="../assets/key-art/steam-small-capsule.png" download>下载</a>
-        </div>
-      </div>
-      <div class="art">
-        <div class="athumb"><img src="../assets/key-art/steam-vertical-capsule-thumb.jpg" alt="Steam竖版封面" loading="lazy"></div>
-        <div class="ameta">
-          <div class="an">Steam竖版封面</div>
-          <div class="asz">PNG · 748 × 896</div>
-          <a class="abtn abtn-orange" href="../assets/key-art/steam-vertical-capsule.png" download>下载</a>
-        </div>
-      </div>
-      <div class="art">
-        <div class="athumb"><img src="../assets/key-art/steam-library-capsule-thumb.jpg" alt="Steam库封面" loading="lazy"></div>
-        <div class="ameta">
-          <div class="an">Steam库封面</div>
-          <div class="asz">PNG · 600 × 900</div>
-          <a class="abtn abtn-orange" href="../assets/key-art/steam-library-capsule.png" download>下载</a>
-        </div>
-      </div>
     </div>
   </div>
 </section>
@@ -737,6 +671,66 @@
           <div class="ad">在HexMap Games的YouTube频道观看最新影像。</div>
         </div>
         <a class="abtn abtn-navy" href="https://www.youtube.com/@HexMapGames" target="_blank" rel="noopener">打开YouTube ↗</a>
+      </div>
+    </div>
+    <h3 id="key-art">主视觉与Steam封面图</h3>
+    <p>可用作报道的头图。无Logo版本方便你放上自己的标题。所有语言版本的页面都使用相同的文件。</p>
+    <div class="art-grid">
+      <div class="art">
+        <div class="athumb"><img src="../assets/key-art/key-art-thumb.jpg" alt="主视觉（含Logo）" loading="lazy"></div>
+        <div class="ameta">
+          <div class="an">主视觉（含Logo）</div>
+          <div class="asz">PNG · 1232 × 706</div>
+          <a class="abtn abtn-orange" href="../assets/key-art/key-art.png" download>下载</a>
+        </div>
+      </div>
+      <div class="art">
+        <div class="athumb"><img src="../assets/key-art/key-art-no-logo-horizontal-thumb.jpg" alt="主视觉（无Logo，横版）" loading="lazy"></div>
+        <div class="ameta">
+          <div class="an">主视觉（无Logo，横版）</div>
+          <div class="asz">PNG · 1232 × 706</div>
+          <a class="abtn abtn-orange" href="../assets/key-art/key-art-no-logo-horizontal.png" download>下载</a>
+        </div>
+      </div>
+      <div class="art">
+        <div class="athumb"><img src="../assets/key-art/key-art-no-logo-vertical-thumb.jpg" alt="主视觉（无Logo，竖版）" loading="lazy"></div>
+        <div class="ameta">
+          <div class="an">主视觉（无Logo，竖版）</div>
+          <div class="asz">PNG · 748 × 896</div>
+          <a class="abtn abtn-orange" href="../assets/key-art/key-art-no-logo-vertical.png" download>下载</a>
+        </div>
+      </div>
+      <div class="art">
+        <div class="athumb"><img src="../assets/key-art/steam-header-capsule-thumb.jpg" alt="Steam页眉封面" loading="lazy"></div>
+        <div class="ameta">
+          <div class="an">Steam页眉封面</div>
+          <div class="asz">PNG · 920 × 430</div>
+          <a class="abtn abtn-orange" href="../assets/key-art/steam-header-capsule.png" download>下载</a>
+        </div>
+      </div>
+      <div class="art">
+        <div class="athumb"><img src="../assets/key-art/steam-small-capsule-thumb.jpg" alt="Steam小型封面" loading="lazy"></div>
+        <div class="ameta">
+          <div class="an">Steam小型封面</div>
+          <div class="asz">PNG · 462 × 174</div>
+          <a class="abtn abtn-orange" href="../assets/key-art/steam-small-capsule.png" download>下载</a>
+        </div>
+      </div>
+      <div class="art">
+        <div class="athumb"><img src="../assets/key-art/steam-vertical-capsule-thumb.jpg" alt="Steam竖版封面" loading="lazy"></div>
+        <div class="ameta">
+          <div class="an">Steam竖版封面</div>
+          <div class="asz">PNG · 748 × 896</div>
+          <a class="abtn abtn-orange" href="../assets/key-art/steam-vertical-capsule.png" download>下载</a>
+        </div>
+      </div>
+      <div class="art">
+        <div class="athumb"><img src="../assets/key-art/steam-library-capsule-thumb.jpg" alt="Steam库封面" loading="lazy"></div>
+        <div class="ameta">
+          <div class="an">Steam库封面</div>
+          <div class="asz">PNG · 600 × 900</div>
+          <a class="abtn abtn-orange" href="../assets/key-art/steam-library-capsule.png" download>下载</a>
+        </div>
       </div>
     </div>
     <div class="note">

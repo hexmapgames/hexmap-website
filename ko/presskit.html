@@ -380,6 +380,7 @@
   .fact .fsub{font-size:.9rem;color:var(--orange);font-weight:500;margin-top:2px;}
 
   /* ---- KEY ART ---- */
+  #key-art{scroll-margin-top:84px;}
   .art-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin-top:8px;}
   .art{
     display:flex;flex-direction:column;background:var(--card);
@@ -420,10 +421,10 @@
   <div class="nav-right">
     <div class="nav-links">
       <a href="#facts">팩트 시트</a>
-      <a href="#key-art">키 아트</a>
       <a href="#about">게임 소개</a>
       <a href="#features">특징</a>
       <a href="#assets">에셋</a>
+      <a href="#key-art">키 아트</a>
       <a class="nav-cta" href="#contact">문의</a>
     </div>
     <div class="lang-switch" role="navigation" aria-label="언어">
@@ -467,73 +468,6 @@
       <div class="fact"><div class="fk">Steam 페이지</div><div class="fv"><a href="https://store.steampowered.com/app/4372150/" target="_blank" rel="noopener">store.steampowered.com →</a></div></div>
       <div class="fact"><div class="fk">웹사이트</div><div class="fv"><a href="https://www.hexmap.games" target="_blank" rel="noopener">www.hexmap.games</a></div></div>
       <div class="fact"><div class="fk">가격</div><div class="fv">미정</div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== KEY ART & STEAM CAPSULES ===== -->
-<section id="key-art">
-  <div class="wrap">
-    <div class="sec-tag">◆ 키 아트 &amp; Steam 캡슐</div>
-    <h2>키 아트와 Steam 캡슐 이미지</h2>
-    <p>기사의 헤더 이미지로 사용하세요. 로고 없는 버전에는 원하는 헤드라인을 얹을 수 있습니다. 이 파일들은 모든 언어 버전 페이지에서 동일합니다.</p>
-    <div class="art-grid">
-      <div class="art">
-        <div class="athumb"><img src="../assets/key-art/key-art-thumb.jpg" alt="키 아트 (로고 포함)" loading="lazy"></div>
-        <div class="ameta">
-          <div class="an">키 아트 (로고 포함)</div>
-          <div class="asz">PNG · 1232 × 706</div>
-          <a class="abtn abtn-orange" href="../assets/key-art/key-art.png" download>다운로드</a>
-        </div>
-      </div>
-      <div class="art">
-        <div class="athumb"><img src="../assets/key-art/key-art-no-logo-horizontal-thumb.jpg" alt="키 아트 (로고 없음, 가로)" loading="lazy"></div>
-        <div class="ameta">
-          <div class="an">키 아트 (로고 없음, 가로)</div>
-          <div class="asz">PNG · 1232 × 706</div>
-          <a class="abtn abtn-orange" href="../assets/key-art/key-art-no-logo-horizontal.png" download>다운로드</a>
-        </div>
-      </div>
-      <div class="art">
-        <div class="athumb"><img src="../assets/key-art/key-art-no-logo-vertical-thumb.jpg" alt="키 아트 (로고 없음, 세로)" loading="lazy"></div>
-        <div class="ameta">
-          <div class="an">키 아트 (로고 없음, 세로)</div>
-          <div class="asz">PNG · 748 × 896</div>
-          <a class="abtn abtn-orange" href="../assets/key-art/key-art-no-logo-vertical.png" download>다운로드</a>
-        </div>
-      </div>
-      <div class="art">
-        <div class="athumb"><img src="../assets/key-art/steam-header-capsule-thumb.jpg" alt="Steam 헤더 캡슐" loading="lazy"></div>
-        <div class="ameta">
-          <div class="an">Steam 헤더 캡슐</div>
-          <div class="asz">PNG · 920 × 430</div>
-          <a class="abtn abtn-orange" href="../assets/key-art/steam-header-capsule.png" download>다운로드</a>
-        </div>
-      </div>
-      <div class="art">
-        <div class="athumb"><img src="../assets/key-art/steam-small-capsule-thumb.jpg" alt="Steam 스몰 캡슐" loading="lazy"></div>
-        <div class="ameta">
-          <div class="an">Steam 스몰 캡슐</div>
-          <div class="asz">PNG · 462 × 174</div>
-          <a class="abtn abtn-orange" href="../assets/key-art/steam-small-capsule.png" download>다운로드</a>
-        </div>
-      </div>
-      <div class="art">
-        <div class="athumb"><img src="../assets/key-art/steam-vertical-capsule-thumb.jpg" alt="Steam 세로 캡슐" loading="lazy"></div>
-        <div class="ameta">
-          <div class="an">Steam 세로 캡슐</div>
-          <div class="asz">PNG · 748 × 896</div>
-          <a class="abtn abtn-orange" href="../assets/key-art/steam-vertical-capsule.png" download>다운로드</a>
-        </div>
-      </div>
-      <div class="art">
-        <div class="athumb"><img src="../assets/key-art/steam-library-capsule-thumb.jpg" alt="Steam 라이브러리 캡슐" loading="lazy"></div>
-        <div class="ameta">
-          <div class="an">Steam 라이브러리 캡슐</div>
-          <div class="asz">PNG · 600 × 900</div>
-          <a class="abtn abtn-orange" href="../assets/key-art/steam-library-capsule.png" download>다운로드</a>
-        </div>
-      </div>
     </div>
   </div>
 </section>
@@ -737,6 +671,66 @@
           <div class="ad">HexMap Games YouTube 채널에서 최신 영상을 확인하세요.</div>
         </div>
         <a class="abtn abtn-navy" href="https://www.youtube.com/@HexMapGames" target="_blank" rel="noopener">YouTube 열기 ↗</a>
+      </div>
+    </div>
+    <h3 id="key-art">키 아트와 Steam 캡슐 이미지</h3>
+    <p>기사의 헤더 이미지로 사용하세요. 로고 없는 버전에는 원하는 헤드라인을 얹을 수 있습니다. 이 파일들은 모든 언어 버전 페이지에서 동일합니다.</p>
+    <div class="art-grid">
+      <div class="art">
+        <div class="athumb"><img src="../assets/key-art/key-art-thumb.jpg" alt="키 아트 (로고 포함)" loading="lazy"></div>
+        <div class="ameta">
+          <div class="an">키 아트 (로고 포함)</div>
+          <div class="asz">PNG · 1232 × 706</div>
+          <a class="abtn abtn-orange" href="../assets/key-art/key-art.png" download>다운로드</a>
+        </div>
+      </div>
+      <div class="art">
+        <div class="athumb"><img src="../assets/key-art/key-art-no-logo-horizontal-thumb.jpg" alt="키 아트 (로고 없음, 가로)" loading="lazy"></div>
+        <div class="ameta">
+          <div class="an">키 아트 (로고 없음, 가로)</div>
+          <div class="asz">PNG · 1232 × 706</div>
+          <a class="abtn abtn-orange" href="../assets/key-art/key-art-no-logo-horizontal.png" download>다운로드</a>
+        </div>
+      </div>
+      <div class="art">
+        <div class="athumb"><img src="../assets/key-art/key-art-no-logo-vertical-thumb.jpg" alt="키 아트 (로고 없음, 세로)" loading="lazy"></div>
+        <div class="ameta">
+          <div class="an">키 아트 (로고 없음, 세로)</div>
+          <div class="asz">PNG · 748 × 896</div>
+          <a class="abtn abtn-orange" href="../assets/key-art/key-art-no-logo-vertical.png" download>다운로드</a>
+        </div>
+      </div>
+      <div class="art">
+        <div class="athumb"><img src="../assets/key-art/steam-header-capsule-thumb.jpg" alt="Steam 헤더 캡슐" loading="lazy"></div>
+        <div class="ameta">
+          <div class="an">Steam 헤더 캡슐</div>
+          <div class="asz">PNG · 920 × 430</div>
+          <a class="abtn abtn-orange" href="../assets/key-art/steam-header-capsule.png" download>다운로드</a>
+        </div>
+      </div>
+      <div class="art">
+        <div class="athumb"><img src="../assets/key-art/steam-small-capsule-thumb.jpg" alt="Steam 스몰 캡슐" loading="lazy"></div>
+        <div class="ameta">
+          <div class="an">Steam 스몰 캡슐</div>
+          <div class="asz">PNG · 462 × 174</div>
+          <a class="abtn abtn-orange" href="../assets/key-art/steam-small-capsule.png" download>다운로드</a>
+        </div>
+      </div>
+      <div class="art">
+        <div class="athumb"><img src="../assets/key-art/steam-vertical-capsule-thumb.jpg" alt="Steam 세로 캡슐" loading="lazy"></div>
+        <div class="ameta">
+          <div class="an">Steam 세로 캡슐</div>
+          <div class="asz">PNG · 748 × 896</div>
+          <a class="abtn abtn-orange" href="../assets/key-art/steam-vertical-capsule.png" download>다운로드</a>
+        </div>
+      </div>
+      <div class="art">
+        <div class="athumb"><img src="../assets/key-art/steam-library-capsule-thumb.jpg" alt="Steam 라이브러리 캡슐" loading="lazy"></div>
+        <div class="ameta">
+          <div class="an">Steam 라이브러리 캡슐</div>
+          <div class="asz">PNG · 600 × 900</div>
+          <a class="abtn abtn-orange" href="../assets/key-art/steam-library-capsule.png" download>다운로드</a>
+        </div>
       </div>
     </div>
     <div class="note">
