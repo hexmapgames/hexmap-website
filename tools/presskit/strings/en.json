@@ -1,5 +1,5 @@
 {
-  "page_title": "Press Kit — Thieves Guild Master · HexMap Games",
+  "page_title": "Press Kit: Thieves Guild Master · HexMap Games",
   "meta_description": "Official press kit for Thieves Guild Master, a turn-based thieves' guild management strategy game by HexMap Games. Fact sheet, features, assets and contact.",
   "lang_switch_label": "Language",
 
@@ -68,12 +68,12 @@
   "features_tag": "Key Features",
   "features_h2": "What makes it tick",
   "features": [
-    ["Calculated-Risk Contracts", "Dozens of contract types — acquisition, sabotage, espionage, smuggling and more. Skills stay hidden until you spend Favor, but the description always offers clues to an observant Guildmaster."],
+    ["Calculated-Risk Contracts", "Dozens of contract types: acquisition, sabotage, espionage, smuggling and more. Skills stay hidden until you spend Favor, but the description always offers clues to an observant Guildmaster."],
     ["Build a Crew of Characters", "Recruit thieves across distinct classes, each with their own skills, traits and personalities. Train them, equip them, and manage loyalty, morale and heat as they grow."],
     ["Guild Headquarters &amp; Perks", "Expand your HQ with unlockable rooms tied to key city NPCs, and grow guild perk trees gained through recruiting Advisors."],
     ["City Map Conquest", "Scout, influence and seize turfs across eight districts and dozens of territories. Establish rackets, claim monopoly bonuses, and paint the map in your colors."],
     ["Three-Faction Politics", "The Nobles, the People and the Veiled Vultures each pull the city differently. Every contract and choice shifts the balance with real consequences."],
-    ["Guildmaster Archetypes", "Choose an archetype that rewrites the rules of play — each with its own perks, restrictions and replay value, some haunted by ghosts from the past."]
+    ["Guildmaster Archetypes", "Choose an archetype that rewrites the rules of play, each with its own perks, restrictions and replay value, some haunted by ghosts from the past."]
   ],
 
   "studio_tag": "The Studio",
@@ -91,24 +91,24 @@
   "zip_aria": "Download the full press kit ZIP",
   "shots_h3": "Screenshots",
   "shots": {
-    "guild-office": ["The Guild Office", "The Guild Office — your headquarters hub", "Guild Office screen"],
-    "guild-members": ["Guild Members", "Guild Members — manage thieves, loyalty &amp; gear", "Guild Members screen"],
-    "available-contracts": ["Available Contracts", "Available Contracts — assign the right crew", "Available Contracts screen"],
-    "city-map": ["City Map", "City Map — expand your influence across Arathia", "City Map screen"],
-    "guild-perks": ["Guild Perks", "Guild Perks — unlock perk trees through Advisors", "Guild Perks screen"],
-    "guild-headquarters": ["Guild Headquarters", "Guild Headquarters — a growing hideout full of crews", "Guild Headquarters view"],
-    "noble-estate": ["Noble Estate", "Noble Estate — meet the clients who hire your guild", "Noble Estate view"],
-    "encounter": ["Encounter", "Encounter — roll the dice when trouble finds your thieves", "Encounter scene"],
-    "contract-resolution": ["Contract Resolution", "Contract Resolution — watch your crew pull off the job", "Contract Resolution scene"]
+    "guild-office": ["The Guild Office", "The Guild Office: your headquarters hub", "Guild Office screen"],
+    "guild-members": ["Guild Members", "Guild Members: manage thieves, loyalty &amp; gear", "Guild Members screen"],
+    "available-contracts": ["Available Contracts", "Available Contracts: assign the right crew", "Available Contracts screen"],
+    "city-map": ["City Map", "City Map: expand your influence across Arathia", "City Map screen"],
+    "guild-perks": ["Guild Perks", "Guild Perks: unlock perk trees through Advisors", "Guild Perks screen"],
+    "guild-headquarters": ["Guild Headquarters", "Guild Headquarters: a growing hideout full of crews", "Guild Headquarters view"],
+    "noble-estate": ["Noble Estate", "Noble Estate: meet the clients who hire your guild", "Noble Estate view"],
+    "encounter": ["Encounter", "Encounter: roll the dice when trouble finds your thieves", "Encounter scene"],
+    "contract-resolution": ["Contract Resolution", "Contract Resolution: watch your crew pull off the job", "Contract Resolution scene"]
   },
   "logos_h3": "Logos &amp; brand",
-  "logo_tgm_name": "Thieves Guild Master — Game Logo (PNG)",
+  "logo_tgm_name": "Thieves Guild Master: Game Logo (PNG)",
   "logo_tgm_desc": "Official pixel-art game title logo, transparent background.",
-  "logo_light_name": "HexMap Games — Logo, light (PNG)",
+  "logo_light_name": "HexMap Games: Logo, light (PNG)",
   "logo_light_desc": "Full studio logo with wordmark, white background.",
-  "logo_dark_name": "HexMap Games — Logo, dark (PNG)",
+  "logo_dark_name": "HexMap Games: Logo, dark (PNG)",
   "logo_dark_desc": "Full studio logo with wordmark, transparent background.",
-  "logo_mark_name": "HexMap Games — Hex Mark (PNG)",
+  "logo_mark_name": "HexMap Games: Hex Mark (PNG)",
   "logo_mark_desc": "Icon-only hex cluster mark, transparent background.",
   "steam_name": "Steam Store Page",
   "steam_desc": "Official capsule art, screenshots and game videos on Steam.",
@@ -117,7 +117,7 @@
   "video_desc": "Watch the latest footage on the HexMap Games YouTube channel.",
   "video_button": "Open YouTube ↗",
   "coverage_label": "Coverage permission:",
-  "coverage_text": "Content creators are welcome. You have HexMap Games' permission to create and share videos, streams or screenshots of the game, including on monetized channels and platforms such as YouTube and Twitch.",
+  "coverage_text": "Content creators are welcome. You have HexMap Games' permission to create and share videos, streams or screenshots of the game, including on monetized channels and platforms such as YouTube, Twitch, TikTok, etc.",
 
   "lb_close": "Close",
   "lb_prev": "Previous",
