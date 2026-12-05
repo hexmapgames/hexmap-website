@@ -241,43 +241,11 @@
     box-shadow:0 34px 64px -36px rgba(2,48,72,0.4);
   }
   @media(max-width:880px){.game-card{grid-template-columns:1fr;}}
-  /* trailer video panel: click-to-play facade */
-  .trailer{position:relative;background:#000;min-height:100%;cursor:pointer;overflow:hidden;}
-  .trailer::before{content:"";display:block;padding-top:62%;}
-  @media(max-width:880px){.trailer::before{padding-top:56.25%;}}
-  .trailer .tr-thumb{
-    position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
-    transition:transform .4s ease,filter .3s ease;
-  }
-  .trailer:hover .tr-thumb{transform:scale(1.04);filter:brightness(.82);}
-  .trailer .tr-shade{
-    position:absolute;inset:0;
-    background:linear-gradient(160deg,rgba(2,48,72,0.35),rgba(1,20,32,0.55));
-  }
-  .trailer .tr-play{
-    position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
-    width:74px;height:74px;border-radius:50%;
-    background:var(--orange);display:flex;align-items:center;justify-content:center;
-    box-shadow:0 12px 30px rgba(2,48,72,0.5);transition:.2s;
-  }
-  .trailer:hover .tr-play{transform:translate(-50%,-50%) scale(1.08);background:var(--orange-dk);}
-  .trailer .tr-play svg{width:30px;height:30px;margin-left:4px;fill:#fff;}
-  .trailer .tr-label{
-    position:absolute;left:24px;bottom:22px;z-index:2;
-    font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;
-    letter-spacing:.12em;text-transform:uppercase;color:#fff;
-    display:flex;align-items:center;gap:9px;
-  }
-  .trailer .tr-label .dot{width:8px;height:8px;border-radius:50%;background:var(--orange);}
-  .trailer .tr-fallback{
-    position:absolute;right:18px;bottom:20px;z-index:3;
-    font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:700;
-    letter-spacing:.04em;color:#fff;
-    background:rgba(2,48,72,0.72);border:1px solid rgba(255,255,255,0.2);
-    padding:7px 12px;border-radius:7px;transition:.2s;
-  }
-  .trailer .tr-fallback:hover{background:var(--orange);border-color:var(--orange);}
-  .trailer iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:5;}
+  /* key art panel (static image, no video) */
+  .key-visual{position:relative;background:#0b2233;min-height:100%;overflow:hidden;}
+  .key-visual::before{content:"";display:block;padding-top:62%;}
+  @media(max-width:880px){.key-visual::before{padding-top:57.3%;}}
+  .key-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;}
   /* steam widget block */
   .steam-block{
     margin-top:24px;background:var(--card);border:1px solid var(--line);
@@ -538,19 +506,12 @@
     </div>
 
     <div class="game-card reveal">
-      <div class="trailer" id="trailer" role="button" tabindex="0"
-           aria-label="Play the Thieves Guild Master trailer">
-        <img class="tr-thumb"
-             src="https://i.ytimg.com/vi/YBS2VvGjIzQ/maxresdefault.jpg"
-             alt="Thieves Guild Master trailer thumbnail"
-             onerror="this.src='https://i.ytimg.com/vi/YBS2VvGjIzQ/hqdefault.jpg'">
-        <div class="tr-shade"></div>
-        <div class="tr-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
-        <div class="tr-label"><span class="dot"></span>Watch the Trailer</div>
-        <a class="tr-fallback" id="trFallback"
-           href="https://www.youtube.com/watch?v=YBS2VvGjIzQ"
-           target="_blank" rel="noopener"
-           onclick="event.stopPropagation()">Trouble playing? Open on YouTube ↗</a>
+      <div class="key-visual">
+        <picture>
+          <source media="(min-width:881px)" srcset="assets/key-art/key-art-no-logo-vertical.png">
+          <img src="assets/key-art/key-art-no-logo-horizontal.png"
+               alt="Thieves Guild Master key art: a stressed young guildmaster at his desk, with a crow and the city behind him">
+        </picture>
       </div>
       <div class="game-body">
         <h3>Run the guild. Take the city.</h3>
@@ -706,29 +667,6 @@
     });
   });
 
-  // click-to-play trailer: only loads the YouTube iframe when the user asks
-  const trailer=document.getElementById('trailer');
-  // The YouTube embed only works from a real http(s) origin. When the page
-  // is opened as a local file, clicking opens the video on YouTube instead
-  // (an embedded player there would fail with Error 153).
-  const canEmbed = location.protocol === 'http:' || location.protocol === 'https:';
-  const watchUrl = 'https://www.youtube.com/watch?v=YBS2VvGjIzQ';
-
-  function playTrailer(){
-    if(!canEmbed){ window.open(watchUrl,'_blank','noopener'); return; }
-    if(trailer.dataset.loaded) return;
-    trailer.dataset.loaded='1';
-    const f=document.createElement('iframe');
-    f.src='https://www.youtube.com/embed/YBS2VvGjIzQ?autoplay=1&rel=0';
-    f.title='Thieves Guild Master: Trailer';
-    f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
-    f.allowFullscreen=true;
-    trailer.appendChild(f);
-  }
-  trailer.addEventListener('click',playTrailer);
-  trailer.addEventListener('keydown',e=>{
-    if(e.key==='Enter'||e.key===' '){e.preventDefault();playTrailer();}
-  });
 </script>
 </body>
 </html>
