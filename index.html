@@ -4,7 +4,20 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>HexMap Games - One more turn</title>
-<meta name="description" content="HexMap Games is an indie studio crafting turn-based strategy and management games with deep worldbuilding. Currently making Thieves Guild Master.">
+<meta name="description" content="HexMap Games is an indie studio crafting turn-based strategy and management games with deep worldbuilding. Currently making Thieves Guild Master™.">
+<link rel="canonical" href="https://www.hexmap.games/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HexMap Games">
+<meta property="og:title" content="HexMap Games: Turn-based worlds worth one more turn">
+<meta property="og:description" content="Indie studio making Thieves Guild Master™, a turn-based thieves' guild management strategy game. Release: Q1 2027 on PC.">
+<meta property="og:url" content="https://www.hexmap.games/">
+<meta property="og:image" content="https://www.hexmap.games/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Thieves Guild Master key art">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@tgm_hexmap">
 <link rel="icon" type="image/png" href="assets/hexmap-mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -122,21 +135,6 @@
   .btn-navy:hover{background:var(--navy-2);transform:translateY(-2px);}
   .btn-ghost{background:transparent;color:var(--navy);border:1px solid var(--navy);}
   .btn-ghost:hover{background:var(--navy);color:#fff;}
-  .join-cta{
-    margin-top:28px;padding:22px 26px;
-    background:var(--card);border:1px solid var(--line);
-    border-left:4px solid var(--orange);border-radius:12px;
-    display:flex;align-items:center;gap:22px;flex-wrap:wrap;max-width:640px;
-  }
-  .join-blurb{margin:0;flex:1;min-width:220px;color:var(--ink-soft);font-size:0.96rem;line-height:1.5;}
-  .btn-orange{
-    display:inline-block;flex:none;padding:12px 22px;border-radius:8px;
-    background:var(--orange);color:#fff;
-    font-family:'JetBrains Mono',monospace;font-weight:700;font-size:13px;
-    letter-spacing:0.04em;text-transform:uppercase;
-    transition:background .2s,transform .2s;text-decoration:none;white-space:nowrap;
-  }
-  .btn-orange:hover{background:var(--orange-dk);transform:translateY(-2px);}
 
   .board-card{
     position:relative;background:var(--card);border:1px solid var(--line);
@@ -226,6 +224,7 @@
   #game{background:var(--paper);}
   .game-head{display:flex;justify-content:space-between;align-items:flex-end;
     flex-wrap:wrap;gap:18px;}
+  .tm{font-size:.45em;vertical-align:super;margin-left:.08em;font-weight:600;}
   .badge{
     font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;
     letter-spacing:.1em;text-transform:uppercase;
@@ -301,6 +300,10 @@
     font-weight:700;letter-spacing:.08em;text-transform:uppercase;
     color:var(--ink-soft);margin-bottom:20px;}
   .game-body > p{color:var(--ink-soft);margin-bottom:24px;}
+  .release{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:-6px 0 22px;padding:0;}
+  .release li{font-size:.86rem;color:var(--navy);background:rgba(234,107,52,0.08);
+    border:1px solid rgba(234,107,52,0.25);border-radius:999px;padding:5px 12px;line-height:1.3;}
+  .release li b{font-weight:600;color:var(--orange-dk);}
   .feat-list{display:flex;flex-direction:column;border-top:1px solid var(--line-soft);}
   .feat{display:flex;gap:15px;padding:16px 0;border-bottom:1px solid var(--line-soft);
     align-items:flex-start;}
@@ -404,10 +407,6 @@
           <a class="btn btn-primary" href="#game">See Our Games</a>
           <a class="btn btn-ghost" href="#studio">Meet the Studio</a>
         </div>
-        <div class="join-cta reveal">
-          <p class="join-blurb">Get major development updates, demo news, playtest opportunities and release announcements, plus a special TGM animated character GIF as a welcome gift.</p>
-          <a class="btn-orange" href="https://thieves-guild-master.kit.com/ca6d421bb8" target="_blank" rel="noopener">Join the Guild</a>
-        </div>
       </div>
 
       <div class="board-card reveal">
@@ -472,10 +471,10 @@
     <h2 class="reveal">Industry veterans, making the games<br>we'd rather be playing.</h2>
     <div class="studio-grid">
       <div class="reveal">
-        <p class="pull">After decades of building big corporate live-service titles, we walked away to make games <span class="hl">we ourselves want to play</span> as lifelong fans of strategy and tabletop games.</p>
+        <p class="pull">After more than a decade of building big corporate live-service titles, we walked away to make games <span class="hl">we ourselves want to play</span> as lifelong fans of strategy and tabletop games.</p>
         <p>Small by design, deep by experience. Between us we've shipped 12+ mid-to-large titles.</p>
         <p>We're decades-deep players of TTRPGs, CRPGs, management and strategy games. Every decision passes through people who genuinely love this genre. The hex map is where the tabletop and the strategy screen meet, so that's what we named the studio.</p>
-        <p>Our goal is simple: make a game that makes you say "just one more turn" at midnight and then keeps awake for hours when you should already be sleeping.</p>
+        <p>Our goal is simple: make a game that makes you say "just one more turn" at midnight and then keeps you awake for hours when you should already be sleeping.</p>
       </div>
       <div class="creed reveal">
         <h3>What We Stand For</h3>
@@ -500,7 +499,7 @@
     <div class="game-head">
       <div class="reveal">
         <div class="section-tag">Our Current Project</div>
-        <h2 style="margin-bottom:0;">Thieves Guild Master</h2>
+        <h2 style="margin-bottom:0;">Thieves Guild Master<span class="tm">™</span></h2>
       </div>
       <span class="badge reveal"><span class="blip"></span>In Development</span>
     </div>
@@ -516,7 +515,12 @@
       <div class="game-body">
         <h3>Run the guild. Take the city.</h3>
         <div class="genre">Turn-Based Strategy / Management · Single-Player</div>
-        <p>Our love in pixelart. A medieval fantasy thieves guild management game set in a feudal city of nobles, rival gangs and shifting politics. Take contracts, build a crew, grow your guild, and paint the city map with your influence, one careful turn at a time.</p>
+        <ul class="release">
+          <li><b>Release:</b> Q1 2027</li>
+          <li><b>Free demo:</b> coming soon</li>
+          <li>PC (Windows, macOS, SteamOS / Linux)</li>
+        </ul>
+        <p>A pixel-art medieval fantasy thieves' guild management game set in a feudal city of nobles, rival gangs and shifting politics. Take contracts, build a crew, grow your guild, and paint the city map with your influence, one careful turn at a time.</p>
         <div class="feat-list">
           <div class="feat">
             <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h12l4 4v12H4z"/><path d="M8 11h8M8 15h6"/></svg></span>
