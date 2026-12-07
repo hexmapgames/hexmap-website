@@ -38,7 +38,7 @@
   "fk_price": "Price",
   "fv_price": "To be announced",
   "fk_ai": "Human-made: no generative AI",
-  "fv_ai": "Generative AI is not used in the original content. Hand-drawn art, human-composed music, human-made sound, and a story written by our team. Translations started as AI-assisted drafts and are reviewed and improved by our community and friends.",
+  "fv_ai": "Generative AI is not used in the original content. Hand-drawn art, human-composed music, human-made sound, and a story written by our team. Translations started as AI-assisted translation drafts and are reviewed and improved by our community and friends. We keep refining them with community feedback.",
 
   "keyart_tag": "Key Art &amp; Steam Capsules",
   "keyart_h2": "Key art &amp; Steam capsules",
