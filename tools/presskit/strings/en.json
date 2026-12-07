@@ -18,6 +18,7 @@
   "demo_line": "Free demo: coming soon",
   "platforms": "PC (Windows, macOS, SteamOS / Linux)",
   "chip_genre": "Strategy / Management",
+  "chip_human": "Human-made: no generative AI",
 
   "facts_tag": "Fact Sheet",
   "facts_h2": "The essentials",
@@ -36,6 +37,8 @@
   "fk_website": "Website",
   "fk_price": "Price",
   "fv_price": "To be announced",
+  "fk_ai": "Generative AI",
+  "fv_ai": "Not used in the original content. Hand-drawn pixel art, manga art and capsule art, human-composed music, human-made sound, and a story written by our team. Translations started as AI-assisted drafts and are reviewed and improved by our community and friends.",
 
   "keyart_tag": "Key Art &amp; Steam Capsules",
   "keyart_h2": "Key art &amp; Steam capsules",
@@ -54,7 +57,7 @@
   "about_tag": "About the Game",
   "about_h2": "Run the guild. Take the city.",
   "short_label": "Short Description",
-  "short_desc": "Thieves Guild Master is a turn-based guild management strategy game. Run a thieves' guild in Arathia, a medieval fantasy city of scheming nobles, hardworking people and rival gangs. Recruit thieves, take risky contracts, and expand your shadow empire one careful turn at a time.",
+  "short_desc": "Thieves Guild Master is a turn-based guild management strategy game with hand-drawn pixel art. Run a thieves' guild in Arathia, a medieval fantasy city of scheming nobles, hardworking people and rival gangs. Recruit thieves, take risky contracts, and expand your shadow empire one careful turn at a time.",
   "full_label": "Full Description",
   "full_desc": [
     "You are the Thieves Guild Master. You start with a handful of rogues, a pile of debts, a humble office, and a few simple contracts on your desk. Every job is a calculated risk. Study its requirements, weigh the reward against the danger, and assign the right crew. Send too many thieves and you'll be noticed; send too few and they won't come back.",
@@ -78,7 +81,7 @@
 
   "studio_tag": "The Studio",
   "studio_h2": "About HexMap Games",
-  "studio_lead": "HexMap Games is a small independent studio crafting turn-based strategy and management games with deep worldbuilding and long-session depth.",
+  "studio_lead": "HexMap Games is a small independent studio crafting turn-based strategy and management games with deep worldbuilding and long-session depth. Our games are made by people, not generative AI.",
   "studio_body": "Between them, the team has led and shipped over a dozen mid-to-large titles at major studios. After more than a decade of building big corporate live-service titles the team walked away to make the games they themselves want to play, as lifelong strategy and tabletop fans. Every decision passes through people who genuinely love the genre. The hex map is where the tabletop and the strategy screen meet, hence the name of the studio.",
   "quote": "\"Our goal is simple: make a game that makes you say <span class=\"hl\">'just one more turn'</span> at midnight and then keeps you awake for hours when you should already be sleeping.\"",
 
