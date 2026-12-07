@@ -18,7 +18,7 @@
   "demo_line": "Free demo: coming soon",
   "platforms": "PC (Windows, macOS, SteamOS / Linux)",
   "chip_genre": "Strategy / Management",
-  "chip_human": "Made by humans, no generative AI",
+  "chip_human": "Human-made: no generative AI",
 
   "facts_tag": "Fact Sheet",
   "facts_h2": "The essentials",
@@ -37,8 +37,8 @@
   "fk_website": "Website",
   "fk_price": "Price",
   "fv_price": "To be announced",
-  "fk_ai": "Generative AI",
-  "fv_ai": "Not used in the original content. Hand-drawn pixel art, manga art and capsule art, human-composed music, human-made sound, and a story written by our team. Translations started as AI-assisted drafts and are reviewed and improved by our community and friends.",
+  "fk_ai": "Human-made: no generative AI",
+  "fv_ai": "Generative AI is not used in the original content. Hand-drawn pixel art, manga art and capsule art, human-composed music, human-made sound, and a story written by our team. Translations started as AI-assisted drafts and are reviewed and improved by our community and friends.",
 
   "keyart_tag": "Key Art &amp; Steam Capsules",
   "keyart_h2": "Key art &amp; Steam capsules",
