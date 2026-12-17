@@ -3,7 +3,7 @@
     python tools/presskit/build.py
 
 Writes:
-    presskit.html, ja/presskit.html, ko/presskit.html, zh/presskit.html
+    presskit.html, es/presskit.html, ja/presskit.html, ko/presskit.html, zh/presskit.html
     assets/press-assets-{en,ja,ko,zh}.zip
     assets/press-assets.zip (copy of the English ZIP, kept for old links)
 
@@ -29,10 +29,14 @@ SITE = "https://www.hexmap.games"
 # code, folder ("" for the root page), html lang, hreflang, og locale, switcher label
 LANGS = [
     ("en", "", "en", "en", "en_US", "EN"),
+    ("es", "es", "es", "es", "es_ES", "ES"),
     ("ja", "ja", "ja", "ja", "ja_JP", "日本語"),
     ("ko", "ko", "ko", "ko", "ko_KR", "한국어"),
     ("zh", "zh", "zh-CN", "zh-Hans", "zh_CN", "简体中文"),
 ]
+
+# Languages with no localized screenshots or ZIP of their own use these.
+ASSET_LANG = {"es": "en"}
 
 SHOTS = [
     "guild-office", "guild-members", "available-contracts",
@@ -80,7 +84,12 @@ def page_url(folder):
     return f"{SITE}/{folder + '/' if folder else ''}presskit"
 
 
+def asset_code(code):
+    return ASSET_LANG.get(code, code)
+
+
 def shot_dir(code):
+    code = asset_code(code)
     return "assets/screenshots/" if code == "en" else f"assets/screenshots/{code}/"
 
 
@@ -154,7 +163,7 @@ def build_page(lang, template, css, js):
         "shots": "\n".join(shots),
         "features": "\n".join(features),
         "full_desc": "\n".join(f"      <p>{p}</p>" for p in s["full_desc"]),
-        "zip": f"{root}assets/press-assets-{code}.zip",
+        "zip": f"{root}assets/press-assets-{asset_code(code)}.zip",
         "css": css,
         "js": js,
     })
@@ -188,6 +197,9 @@ def main():
     js = read(os.path.join(HERE, "presskit.js"))
     for lang in LANGS:
         build_page(lang, template, css, js)
+        if lang[0] in ASSET_LANG:
+            print(f"{lang[0]}: {page_url(lang[1])}  uses the {ASSET_LANG[lang[0]]} ZIP")
+            continue
         zpath = build_zip(lang[0])
         print(f"{lang[0]}: {page_url(lang[1])}  zip {os.path.getsize(zpath) // 1024} KB")
     shutil.copyfile(
