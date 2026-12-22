@@ -1,0 +1,678 @@
+<!-- HexMap Games: Studio Website · light hex-tactics theme -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HexMap Games - One more turn</title>
+<meta name="description" content="HexMap Games is an indie studio crafting turn-based strategy and management games with deep worldbuilding. Currently making Thieves Guild Master™.">
+<link rel="canonical" href="https://www.hexmap.games/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HexMap Games">
+<meta property="og:title" content="HexMap Games: Turn-based worlds worth one more turn">
+<meta property="og:description" content="Indie studio making Thieves Guild Master™, a turn-based thieves' guild management strategy game with hand-drawn pixel art. Human-made: No generative AI art, music or sound. Release: Q1 2027 on PC.">
+<meta property="og:url" content="https://www.hexmap.games/">
+<meta property="og:image" content="https://www.hexmap.games/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Thieves Guild Master key art">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@tgm_hexmap">
+<link rel="icon" type="image/png" href="assets/hexmap-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mada:wght@500;600;700&family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:      #023048;
+    --navy-2:    #0a3f5c;
+    --orange:    #ea6b34;
+    --orange-dk: #d4571f;
+    --paper:     #f6f3ec;
+    --paper-2:   #efe9dc;
+    --card:      #ffffff;
+    --ink:       #023048;
+    --ink-soft:  #4f6571;
+    --line:      #e0d9c8;
+    --line-soft: #ebe5d7;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Outfit',system-ui,sans-serif;
+    font-size:18px;line-height:1.62;
+    overflow-x:hidden;-webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none;}
+  ::selection{background:var(--orange);color:#fff;}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 32px;}
+
+  .hexbg{
+    position:absolute;inset:0;pointer-events:none;z-index:0;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='69.28' viewBox='0 0 120 69.28'><g fill='none' stroke='%23E5E1D9' stroke-width='1.1'><path d='M40 0 L20 34.64 L-20 34.64 L-40 0 L-20 -34.64 L20 -34.64 Z'/><path d='M40 69.28 L20 103.92 L-20 103.92 L-40 69.28 L-20 34.64 L20 34.64 Z'/><path d='M100 34.64 L80 69.28 L40 69.28 L20 34.64 L40 0 L80 0 Z'/><path d='M160 0 L140 34.64 L100 34.64 L80 0 L100 -34.64 L140 -34.64 Z'/><path d='M160 69.28 L140 103.92 L100 103.92 L80 69.28 L100 34.64 L140 34.64 Z'/></g></svg>");
+    background-size:120px 69.28px;
+    opacity:0.65;
+  }
+
+  /* ---------- NAV ---------- */
+  nav{
+    position:fixed;top:0;left:0;right:0;z-index:1000;
+    display:flex;justify-content:space-between;align-items:center;
+    padding:16px 32px;transition:.28s;
+  }
+  nav.solid{
+    background:rgba(246,243,236,0.93);
+    border-bottom:1px solid var(--line);
+    padding:10px 32px;backdrop-filter:blur(10px);
+  }
+  .brand{display:flex;align-items:center;gap:11px;}
+  .brand img{width:38px;height:auto;display:block;}
+  .brand-name{font-family:'Mada',system-ui,sans-serif;font-weight:700;font-size:20px;color:var(--navy);}
+  .brand-name b{color:var(--orange);font-weight:700;}
+  .nav-links{display:flex;gap:30px;align-items:center;}
+  .nav-links a{font-size:14px;font-weight:500;color:var(--ink-soft);transition:.2s;}
+  .nav-links a:hover{color:var(--orange);}
+  .nav-cta{
+    font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:700;
+    letter-spacing:.04em;text-transform:uppercase;
+    background:var(--navy);color:#fff!important;padding:9px 17px;border-radius:7px;
+  }
+  .nav-cta:hover{background:var(--orange);}
+  @media(max-width:820px){.nav-links a:not(.nav-cta){display:none;}}
+
+  /* ---------- HERO ---------- */
+  header{
+    position:relative;min-height:100vh;display:flex;align-items:center;
+    padding:120px 0 60px;
+    background:
+      radial-gradient(ellipse at 85% 25%,rgba(234,107,52,0.12),transparent 55%),
+      radial-gradient(ellipse at 8% 95%,rgba(2,48,72,0.07),transparent 55%),
+      var(--paper);
+    overflow:hidden;
+  }
+  .hero-grid{
+    position:relative;z-index:2;
+    display:grid;grid-template-columns:1.04fr .96fr;gap:56px;align-items:center;
+  }
+  @media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:48px;}}
+  .pill{
+    display:inline-flex;align-items:center;gap:9px;
+    font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;
+    letter-spacing:.12em;text-transform:uppercase;color:var(--navy);
+    background:var(--card);border:1px solid var(--line);
+    padding:8px 14px;border-radius:100px;margin-bottom:26px;
+  }
+  .pill .blip{width:8px;height:8px;border-radius:50%;background:var(--orange);
+    box-shadow:0 0 0 4px rgba(234,107,52,0.18);}
+  h1{
+    font-family:'Mada',system-ui,sans-serif;font-weight:600;
+    font-size:clamp(2.6rem,6vw,4.6rem);line-height:1.04;
+    color:var(--navy);letter-spacing:-0.01em;
+  }
+  h1 em{font-style:normal;color:var(--orange);}
+  .hero-sub{
+    font-size:clamp(1.08rem,1.7vw,1.32rem);color:var(--ink-soft);
+    max-width:520px;margin-top:24px;
+  }
+  .motto{
+    margin-top:30px;display:flex;align-items:center;gap:14px;
+    font-family:'Mada',system-ui,sans-serif;font-style:italic;font-size:1.18rem;color:var(--navy);
+  }
+  .motto::before{content:"";width:34px;height:3px;background:var(--orange);border-radius:2px;}
+  .cta-row{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap;}
+  .btn{
+    font-family:'JetBrains Mono',monospace;font-size:12.5px;font-weight:700;
+    letter-spacing:.05em;text-transform:uppercase;
+    padding:15px 26px;border-radius:9px;cursor:pointer;transition:.2s;
+    display:inline-flex;align-items:center;gap:9px;
+  }
+  .btn-primary{background:var(--orange);color:#fff;border:1px solid var(--orange);}
+  .btn-primary:hover{background:var(--orange-dk);transform:translateY(-2px);
+    box-shadow:0 12px 26px rgba(234,107,52,0.30);}
+  .btn-navy{background:var(--navy);color:#fff;border:1px solid var(--navy);}
+  .btn-navy:hover{background:var(--navy-2);transform:translateY(-2px);}
+  .btn-ghost{background:transparent;color:var(--navy);border:1px solid var(--navy);}
+  .btn-ghost:hover{background:var(--navy);color:#fff;}
+
+  .board-card{
+    position:relative;background:var(--card);border:1px solid var(--line);
+    border-radius:18px;padding:26px;
+    box-shadow:0 30px 60px -28px rgba(2,48,72,0.35);
+  }
+  .board-card .bc-top{
+    display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;
+  }
+  .bc-label{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;
+    letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);}
+  .bc-turn{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;
+    color:var(--orange);background:rgba(234,107,52,0.10);
+    padding:4px 10px;border-radius:6px;letter-spacing:.06em;}
+  .board-svg{display:block;width:100%;height:auto;border-radius:10px;}
+  .hex-cell{transition:transform .2s ease,fill .2s ease;cursor:pointer;
+    transform-origin:center;transform-box:fill-box;}
+  .hex-cell:hover{fill:var(--orange);transform:translateY(-3px);}
+  .bc-legend{
+    display:flex;gap:18px;flex-wrap:wrap;margin-top:16px;
+    font-family:'JetBrains Mono',monospace;font-size:10.5px;
+    letter-spacing:.05em;color:var(--ink-soft);
+  }
+  .bc-legend span{display:flex;align-items:center;gap:7px;}
+  .swatch{width:11px;height:11px;border-radius:3px;}
+
+  /* ---------- SECTION SCAFFOLD ---------- */
+  section{position:relative;padding:108px 0;}
+  .section-tag{
+    font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;
+    letter-spacing:.16em;text-transform:uppercase;color:var(--orange);
+    display:flex;align-items:center;gap:10px;margin-bottom:16px;
+  }
+  .section-tag::before{
+    content:"";width:22px;height:22px;flex:none;background:var(--orange);
+    -webkit-mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M12 2 L21 7 L21 17 L12 22 L3 17 L3 7 Z'/></svg>") center/contain no-repeat;
+            mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M12 2 L21 7 L21 17 L12 22 L3 17 L3 7 Z'/></svg>") center/contain no-repeat;
+  }
+  h2{
+    font-family:'Mada',system-ui,sans-serif;font-weight:600;
+    font-size:clamp(1.9rem,3.8vw,2.9rem);line-height:1.16;
+    color:var(--navy);margin-bottom:18px;letter-spacing:-0.01em;
+  }
+  .lead{font-size:1.18rem;color:var(--ink-soft);max-width:660px;}
+
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease;}
+  .reveal.in{opacity:1;transform:none;}
+
+  /* ---------- STUDIO ---------- */
+  #studio{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .studio-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:60px;align-items:start;margin-top:44px;}
+  @media(max-width:860px){.studio-grid{grid-template-columns:1fr;gap:42px;}}
+  .studio-grid p{margin-bottom:18px;}
+  .studio-grid p:last-child{margin-bottom:0;}
+  .pull{font-family:'Mada',system-ui,sans-serif;font-size:1.4rem;line-height:1.4;color:var(--navy);}
+  .pull .hl{color:var(--orange);font-style:italic;}
+  .creed{
+    background:var(--paper);border:1px solid var(--line);border-radius:16px;
+    padding:32px;position:relative;
+  }
+  .creed h3{
+    font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:700;
+    letter-spacing:.12em;text-transform:uppercase;color:var(--orange);margin-bottom:20px;
+  }
+  .creed-item{display:flex;gap:13px;margin-bottom:17px;font-size:1.02rem;}
+  .creed-item:last-child{margin-bottom:0;}
+  .creed-item .hx{
+    width:18px;height:18px;flex:none;margin-top:4px;background:var(--navy);
+    -webkit-mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M12 2 L21 7 L21 17 L12 22 L3 17 L3 7 Z'/></svg>") center/contain no-repeat;
+            mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M12 2 L21 7 L21 17 L12 22 L3 17 L3 7 Z'/></svg>") center/contain no-repeat;
+  }
+
+  /* ---------- STATS STRIP ---------- */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:60px;}
+  @media(max-width:640px){.stats{grid-template-columns:repeat(2,1fr);}}
+  .stat{
+    background:var(--paper);border:1px solid var(--line);border-radius:14px;
+    padding:26px 20px;text-align:center;transition:.2s;
+  }
+  .stat:hover{border-color:var(--orange);transform:translateY(-3px);}
+  .stat .num{font-family:'Mada',system-ui,sans-serif;font-weight:700;font-size:2.4rem;
+    color:var(--orange);line-height:1;}
+  .stat .lbl{font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:700;
+    letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-top:10px;}
+
+  /* ---------- GAME ---------- */
+  #game{background:var(--paper);}
+  .game-head{display:flex;justify-content:space-between;align-items:flex-end;
+    flex-wrap:wrap;gap:18px;}
+  .tm{font-size:.45em;vertical-align:super;margin-left:.08em;font-weight:600;}
+  .badge{
+    font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;
+    letter-spacing:.1em;text-transform:uppercase;
+    background:rgba(2,48,72,0.06);color:var(--navy);
+    border:1px solid var(--line);padding:8px 14px;border-radius:100px;
+    display:flex;align-items:center;gap:8px;white-space:nowrap;
+  }
+  .badge .blip{width:7px;height:7px;border-radius:50%;background:var(--orange);}
+  .game-card{
+    margin-top:44px;background:var(--card);border:1px solid var(--line);
+    border-radius:20px;overflow:hidden;
+    display:grid;grid-template-columns:1.02fr 1fr;
+    box-shadow:0 34px 64px -36px rgba(2,48,72,0.4);
+  }
+  @media(max-width:880px){.game-card{grid-template-columns:1fr;}}
+  /* key art panel (static image, no video) */
+  .key-visual{position:relative;background:#0b2233;min-height:100%;overflow:hidden;}
+  .key-visual::before{content:"";display:block;padding-top:62%;}
+  @media(max-width:880px){.key-visual::before{padding-top:57.3%;}}
+  .key-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;}
+  /* steam widget block */
+  .steam-block{
+    margin-top:24px;background:var(--card);border:1px solid var(--line);
+    border-radius:16px;padding:24px;text-align:center;
+    box-shadow:0 18px 40px -30px rgba(2,48,72,0.4);
+  }
+  .steam-block .sb-label{
+    font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;
+    letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);
+    margin-bottom:16px;display:flex;align-items:center;justify-content:center;gap:8px;
+  }
+  .steam-block .sb-label .blip{width:7px;height:7px;border-radius:50%;background:var(--orange);}
+  .steam-frame{
+    width:100%;max-width:646px;margin:0 auto;border-radius:8px;overflow:hidden;
+  }
+  .steam-frame iframe{display:block;width:100%;height:190px;border:0;}
+  /* gameplay screenshot strip */
+  .shot-strip{margin-top:24px;}
+  .shot-strip .ss-label{
+    font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;
+    letter-spacing:.12em;text-transform:uppercase;color:var(--orange);
+    margin-bottom:14px;display:flex;align-items:center;gap:8px;
+  }
+  .shot-strip .ss-label::before{
+    content:"";width:16px;height:16px;background:var(--orange);
+    -webkit-mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M12 2 L21 7 L21 17 L12 22 L3 17 L3 7 Z'/></svg>") center/contain no-repeat;
+            mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M12 2 L21 7 L21 17 L12 22 L3 17 L3 7 Z'/></svg>") center/contain no-repeat;
+  }
+  .ss-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;}
+  @media(max-width:680px){.ss-grid{grid-template-columns:1fr 1fr;}}
+  @media(max-width:440px){.ss-grid{grid-template-columns:1fr;}}
+  .ss{
+    border:1px solid var(--line);border-radius:11px;overflow:hidden;
+    background:#000;aspect-ratio:16/9;transition:.2s;
+  }
+  .ss:hover{border-color:var(--orange);transform:translateY(-3px);
+    box-shadow:0 14px 28px -20px rgba(2,48,72,0.5);}
+  .ss img{width:100%;height:100%;object-fit:cover;display:block;
+    transition:transform .35s ease;}
+  .ss:hover img{transform:scale(1.05);}
+  .shot-strip .ss-more{
+    margin-top:14px;text-align:center;
+    font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;
+    letter-spacing:.05em;text-transform:uppercase;
+  }
+  .shot-strip .ss-more a{color:var(--orange);}
+  .shot-strip .ss-more a:hover{text-decoration:underline;}
+  .game-body{padding:46px 42px;}
+  @media(max-width:520px){.game-body{padding:34px 26px;}}
+  .game-body h3{font-family:'Mada',system-ui,sans-serif;font-weight:600;font-size:1.7rem;
+    color:var(--navy);margin-bottom:6px;}
+  .game-body .genre{font-family:'JetBrains Mono',monospace;font-size:10.5px;
+    font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--ink-soft);margin-bottom:20px;}
+  .game-body > p{color:var(--ink-soft);margin-bottom:24px;}
+  .release{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:-6px 0 22px;padding:0;}
+  .release li{font-size:.86rem;color:var(--navy);background:rgba(234,107,52,0.08);
+    border:1px solid rgba(234,107,52,0.25);border-radius:999px;padding:5px 12px;line-height:1.3;}
+  .release li b{font-weight:600;color:var(--orange-dk);}
+  .feat-list{display:flex;flex-direction:column;border-top:1px solid var(--line-soft);}
+  .feat{display:flex;gap:15px;padding:16px 0;border-bottom:1px solid var(--line-soft);
+    align-items:flex-start;}
+  .feat .ico{flex:none;width:38px;height:38px;border-radius:9px;
+    background:rgba(234,107,52,0.10);display:flex;align-items:center;justify-content:center;}
+  .feat .ico svg{width:21px;height:21px;color:var(--orange);}
+  .feat .ft{font-family:'Mada',system-ui,sans-serif;font-weight:600;font-size:1.05rem;color:var(--navy);}
+  .feat .fd{font-size:.96rem;color:var(--ink-soft);line-height:1.45;}
+  .game-body .btn{margin-top:28px;}
+
+  /* ---------- CRAFT ---------- */
+  #craft{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px;}
+  @media(max-width:780px){.pillars{grid-template-columns:1fr;}}
+  .pillar{
+    background:var(--paper);border:1px solid var(--line);border-radius:16px;
+    padding:34px 28px;transition:.22s;
+  }
+  .pillar:hover{transform:translateY(-4px);border-color:var(--orange);
+    box-shadow:0 20px 38px -24px rgba(2,48,72,0.35);}
+  .hexnum{
+    width:46px;height:46px;background:var(--navy);
+    clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);
+    display:flex;align-items:center;justify-content:center;
+    font-family:'JetBrains Mono',monospace;font-weight:700;font-size:14px;color:#fff;
+    transition:.22s;
+  }
+  .pillar:hover .hexnum{background:var(--orange);}
+  .pillar h4{font-family:'Mada',system-ui,sans-serif;font-weight:600;font-size:1.28rem;
+    color:var(--navy);margin:18px 0 10px;}
+  .pillar p{font-size:1rem;color:var(--ink-soft);}
+
+  /* ---------- CONTACT ---------- */
+  #contact{
+    background:
+      radial-gradient(ellipse at 50% 130%,rgba(234,107,52,0.14),transparent 60%),
+      var(--paper);
+    text-align:center;
+  }
+  #contact .section-tag{justify-content:center;}
+  #contact h2{margin-bottom:16px;}
+  #contact .lead{margin:0 auto 34px;}
+  .contact-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;}
+  .channels{margin-top:46px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap;}
+  .channels a{
+    display:flex;align-items:center;gap:9px;
+    font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:700;
+    letter-spacing:.05em;text-transform:uppercase;color:var(--navy);
+    background:var(--card);border:1px solid var(--line);
+    padding:11px 18px;border-radius:9px;transition:.2s;
+  }
+  .channels a:hover{border-color:var(--orange);color:var(--orange);transform:translateY(-2px);}
+  .channels svg{width:16px;height:16px;}
+
+  /* ---------- FOOTER ---------- */
+  footer{background:var(--navy);color:#cfe0e8;padding:46px 0 38px;}
+  .foot-top{display:flex;justify-content:space-between;align-items:center;
+    flex-wrap:wrap;gap:22px;padding-bottom:26px;border-bottom:1px solid rgba(255,255,255,0.1);}
+  .foot-brand{display:flex;align-items:center;gap:11px;}
+  .foot-brand img{width:40px;height:auto;}
+  .foot-brand .fb-name{font-family:'Mada',system-ui,sans-serif;font-weight:700;font-size:19px;color:#fff;}
+  .foot-brand .fb-name b{color:var(--orange);}
+  .foot-nav{display:flex;gap:24px;flex-wrap:wrap;
+    font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;
+    letter-spacing:.06em;text-transform:uppercase;}
+  .foot-nav a{color:#9fbac8;transition:.2s;}
+  .foot-nav a:hover{color:var(--orange);}
+  .foot-bot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
+    padding-top:22px;font-family:'JetBrains Mono',monospace;font-size:10.5px;
+    letter-spacing:.05em;color:#7d9bab;text-transform:uppercase;}
+</style>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav id="nav">
+  <a class="brand" href="#top">
+    <img src="assets/hexmap-logo.png" alt="HexMap Games">
+<!--    <span class="brand-name">Hex<b>Map</b> Games</span>  -->
+  </a>
+  <div class="nav-links">
+    <a href="#studio">Studio</a>
+    <a href="#game">Our Games</a>
+    <a href="#craft">Craft</a>
+    <a href="presskit.html">Press Kit</a>
+    <a class="nav-cta" href="#contact">Get In Touch</a>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<header id="top">
+  <div class="hexbg"></div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="pill reveal"><span class="blip"></span>Strategy Game Studio</div>
+        <h1 class="reveal">Turn-based worlds<br>worth <em>one more turn.</em></h1>
+        <p class="hero-sub reveal">HexMap Games is an indie studio crafting turn-based strategy and management games with deep worldbuilding and long-session depth.</p>
+        <div class="motto reveal">"Just one more turn" is our entire design philosophy.</div>
+        <div class="cta-row reveal">
+          <a class="btn btn-primary" href="#game">See Our Games</a>
+          <a class="btn btn-ghost" href="#studio">Meet the Studio</a>
+        </div>
+      </div>
+
+      <div class="board-card reveal">
+        <div class="bc-top">
+          <span class="bc-label"></span>
+          <span class="bc-turn">Turn 14</span>
+        </div>
+        <svg class="board-svg" viewBox="0 0 420 320" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <g id="hx"><path d="M0,-30 L26,-15 L26,15 L0,30 L-26,15 L-26,-15 Z"/></g>
+          </defs>
+          <g stroke="#ffffff" stroke-width="2.5">
+            <use href="#hx" x="62"  y="50"  class="hex-cell" fill="#cfe6e2"/>
+            <use href="#hx" x="114" y="50"  class="hex-cell" fill="#023048"/>
+            <use href="#hx" x="166" y="50"  class="hex-cell" fill="#cfe6e2"/>
+            <use href="#hx" x="218" y="50"  class="hex-cell" fill="#cfe6e2"/>
+            <use href="#hx" x="270" y="50"  class="hex-cell" fill="#ea6b34"/>
+            <use href="#hx" x="322" y="50"  class="hex-cell" fill="#cfe6e2"/>
+            <use href="#hx" x="88"  y="95"  class="hex-cell" fill="#cfe6e2"/>
+            <use href="#hx" x="140" y="95"  class="hex-cell" fill="#cfe6e2"/>
+            <use href="#hx" x="192" y="95"  class="hex-cell" fill="#023048"/>
+            <use href="#hx" x="244" y="95"  class="hex-cell" fill="#cfe6e2"/>
+            <use href="#hx" x="296" y="95"  class="hex-cell" fill="#cfe6e2"/>
+            <use href="#hx" x="62"  y="140" class="hex-cell" fill="#ea6b34"/>
+            <use href="#hx" x="114" y="140" class="hex-cell" fill="#cfe6e2"/>
+            <use href="#hx" x="166" y="140" class="hex-cell" fill="#cfe6e2"/>
+            <use href="#hx" x="218" y="140" class="hex-cell" fill="#cfe6e2"/>
+            <use href="#hx" x="270" y="140" class="hex-cell" fill="#cfe6e2"/>
+            <use href="#hx" x="322" y="140" class="hex-cell" fill="#023048"/>
+            <use href="#hx" x="88"  y="185" class="hex-cell" fill="#cfe6e2"/>
+            <use href="#hx" x="140" y="185" class="hex-cell" fill="#cfe6e2"/>
+            <use href="#hx" x="192" y="185" class="hex-cell" fill="#ea6b34"/>
+            <use href="#hx" x="244" y="185" class="hex-cell" fill="#cfe6e2"/>
+            <use href="#hx" x="296" y="185" class="hex-cell" fill="#cfe6e2"/>
+            <use href="#hx" x="62"  y="230" class="hex-cell" fill="#cfe6e2"/>
+            <use href="#hx" x="114" y="230" class="hex-cell" fill="#cfe6e2"/>
+            <use href="#hx" x="166" y="230" class="hex-cell" fill="#023048"/>
+            <use href="#hx" x="218" y="230" class="hex-cell" fill="#cfe6e2"/>
+            <use href="#hx" x="270" y="230" class="hex-cell" fill="#cfe6e2"/>
+            <use href="#hx" x="322" y="230" class="hex-cell" fill="#cfe6e2"/>
+          </g>
+          <g>
+            <circle cx="270" cy="50"  r="11" fill="#fff"/><circle cx="270" cy="50"  r="6" fill="#023048"/>
+            <circle cx="62"  cy="140" r="11" fill="#fff"/><circle cx="62"  cy="140" r="6" fill="#023048"/>
+            <circle cx="192" cy="185" r="11" fill="#fff"/><circle cx="192" cy="185" r="6" fill="#023048"/>
+          </g>
+        </svg>
+        <div class="bc-legend">
+          <span><i class="swatch" style="background:#023048;"></i>You</span>
+          <span><i class="swatch" style="background:#ea6b34;"></i>Opponent</span>
+          <span><i class="swatch" style="background:#cfe6e2;"></i>Open Tile</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ===== STUDIO ===== -->
+<section id="studio">
+  <div class="wrap">
+    <div class="section-tag reveal">The Team</div>
+    <h2 class="reveal">Industry veterans, making the games<br>we'd rather be playing.</h2>
+    <div class="studio-grid">
+      <div class="reveal">
+        <p class="pull">After more than a decade of building big corporate live-service titles, we walked away to make games <span class="hl">we ourselves want to play</span> as lifelong fans of strategy and tabletop games.</p>
+        <p>Small by design, deep by experience. Between us we've shipped 12+ mid-to-large titles.</p>
+        <p>We're decades-deep players of TTRPGs, CRPGs, management and strategy games. Every decision passes through people who genuinely love this genre. The hex map is where the tabletop and the strategy screen meet, so that's what we named the studio.</p>
+        <p>Our goal is simple: make a game that makes you say "just one more turn" at midnight and then keeps you awake for hours when you should already be sleeping.</p>
+      </div>
+      <div class="creed reveal">
+        <h3>What We Stand For</h3>
+        <div class="creed-item"><span class="hx"></span><span><strong>Depth.</strong> Systems that reward attention and planning.</span></div>
+        <div class="creed-item"><span class="hx"></span><span><strong>Worldbuilding & Lore.</strong> A setting you believe in before a single number is balanced.</span></div>
+        <div class="creed-item"><span class="hx"></span><span><strong>The midnight test.</strong> It isn't finished if it doesn't earn "one more turn".</span></div>
+        <div class="creed-item"><span class="hx"></span><span><strong>Small and honest.</strong> Just the game you bought, no dark patterns or treadmills.</span></div>
+        <div class="creed-item"><span class="hx"></span><span><strong>Made by people.</strong> Hand-drawn art, human-composed music, human-made sound, and a story written by our team. No generative AI art, music or sound.</span></div>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat reveal"><div class="num">12+</div><div class="lbl">Mid-Large Scale Games Shipped</div></div>
+      <div class="stat reveal"><div class="num">15+</div><div class="lbl">Avg. Years In Industry</div></div>
+      <div class="stat reveal"><div class="num">1</div><div class="lbl">Game In Development</div></div>
+      <div class="stat reveal"><div class="num">∞</div><div class="lbl">"One More Turn"</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GAME ===== -->
+<section id="game">
+  <div class="wrap">
+    <div class="game-head">
+      <div class="reveal">
+        <div class="section-tag">Our Current Project</div>
+        <h2 style="margin-bottom:0;">Thieves Guild Master<span class="tm">™</span></h2>
+      </div>
+      <span class="badge reveal"><span class="blip"></span>In Development</span>
+    </div>
+
+    <div class="game-card reveal">
+      <div class="key-visual">
+        <picture>
+          <source media="(min-width:881px)" srcset="assets/key-art/key-art-no-logo-vertical.png">
+          <img src="assets/key-art/key-art-no-logo-horizontal.png"
+               alt="Thieves Guild Master key art: a stressed young guildmaster at his desk, with a crow and the city behind him">
+        </picture>
+      </div>
+      <div class="game-body">
+        <h3>Run the guild. Take the city.</h3>
+        <div class="genre">Turn-Based Strategy / Management · Single-Player</div>
+        <ul class="release">
+          <li><b>Release:</b> Q1 2027</li>
+          <li><b>Free demo:</b> coming soon</li>
+          <li>PC (Windows, macOS, SteamOS / Linux)</li>
+          <li><b>Human-made:</b> No generative AI art, music or sound</li>
+        </ul>
+        <p>A hand-drawn pixel-art medieval fantasy thieves' guild management game set in a feudal city of nobles, rival gangs and shifting politics. Take contracts, build a crew, grow your guild, and paint the city map with your influence, one careful turn at a time.</p>
+        <div class="feat-list">
+          <div class="feat">
+            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h12l4 4v12H4z"/><path d="M8 11h8M8 15h6"/></svg></span>
+            <div><div class="ft">Contract Strategy</div><div class="fd">Weigh risk against reward and assign the right crew to every job.</div></div>
+          </div>
+          <div class="feat">
+            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="8" r="3"/><circle cx="16" cy="11" r="2.4"/><path d="M3 20c0-3.3 2.7-5 6-5s6 1.7 6 5M14 20c0-2 1-3.5 3-3.5s4 1 4 3.5"/></svg></span>
+            <div><div class="ft">Crew Building</div><div class="fd">Recruit thieves with their own skills, traits, loyalty and morale.</div></div>
+          </div>
+          <div class="feat">
+            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18M3 8l9-5 9 5M5 8v9a7 4 0 0 0 14 0V8"/></svg></span>
+            <div><div class="ft">Guild Progression</div><div class="fd">Upgrade the guild hall, unlock perks and climb reputation across factions.</div></div>
+          </div>
+          <div class="feat">
+            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 L21 7 L21 17 L12 22 L3 17 L3 7 Z"/><path d="M12 8l4.6 2.6v5L12 18l-4.6-2.6v-5z"/></svg></span>
+            <div><div class="ft">City Influence</div><div class="fd">Conquer the city, turf by turf, until the whole map turns yours.</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="shot-strip reveal">
+      <div class="ss-label">From the Game</div>
+      <div class="ss-grid">
+        <div class="ss"><img src="assets/screenshots/city-map-thumb.jpg" alt="The city map" loading="lazy"></div>
+        <div class="ss"><img src="assets/screenshots/contract-resolution-thumb.jpg" alt="Contract resolution" loading="lazy"></div>
+        <div class="ss"><img src="assets/screenshots/available-contracts-thumb.jpg" alt="Available contracts" loading="lazy"></div>
+      </div>
+      <div class="ss-more"><a href="presskit.html#assets">See all screenshots →</a></div>
+    </div>
+
+    <div class="steam-block reveal">
+      <div class="sb-label"><span class="blip"></span>Wishlist on Steam</div>
+      <div class="steam-frame">
+        <iframe src="https://store.steampowered.com/widget/4372150/"
+          title="Thieves Guild Master on Steam" loading="lazy"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CRAFT ===== -->
+<section id="craft">
+  <div class="wrap">
+    <div class="section-tag reveal">How We Build</div>
+    <h2 class="reveal">Three things every HexMap game has to earn.</h2>
+    <p class="lead reveal">We come from strategy, management and the tabletop. These are the standards we hold our own work to.</p>
+    <div class="pillars">
+      <div class="pillar reveal">
+        <div class="hexnum">01</div>
+        <h4>A World With Weight</h4>
+        <p>Believable settings with history, factions and consequences. Worldbuilding leads; mechanics follow.</p>
+      </div>
+      <div class="pillar reveal">
+        <div class="hexnum">02</div>
+        <h4>Meaningful Systems</h4>
+        <p>Weaving strategy and management layers together, depth that rewards a curious, patient player.</p>
+      </div>
+      <div class="pillar reveal">
+        <div class="hexnum">03</div>
+        <h4>Session Length You Feel</h4>
+        <p>The pacing of a great campaign night. Keep clicking "end turn", and at some point realize you're going to be late to work tomorrow.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+  <div class="wrap">
+    <div class="section-tag reveal">Get In Touch</div>
+    <h2 class="reveal">Press, players and fellow strategists welcome.</h2>
+    <p class="lead reveal">Following along, covering the game, or just want to talk turn-based design? Our door is open.</p>
+    <div class="contact-row reveal">
+      <a class="btn btn-primary" href="mailto:hello@hexmap.games">hello@hexmap.games</a>
+      <a class="btn btn-navy" href=https://www.hexmap.games/presskit target="_blank" rel="noopener">Press Kit & Inquiries</a>
+    </div>
+    <div class="channels reveal">
+      <a href="https://x.com/tgm_hexmap" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-6.9 7.9L23 22h-6.4l-5-6.5L5.8 22H2.7l7.4-8.4L1.5 2H8l4.5 6 5.4-6Zm-1.1 18h1.7L7.3 3.8H5.5L17.8 20Z"/></svg>
+        X / Twitter
+      </a>
+      <a href="https://www.youtube.com/@HexMapGames" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 7.2a3 3 0 0 0-2.1-2.1C19.5 4.5 12 4.5 12 4.5s-7.5 0-9.4.6A3 3 0 0 0 .5 7.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-4.8ZM9.6 15.6V8.4l6.2 3.6-6.2 3.6Z"/></svg>
+        YouTube
+      </a>
+      <a href="https://discord.gg/JzdPgnDEnr" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.2.5a18 18 0 0 1 4.3 1.4 16.6 16.6 0 0 0-14.9 0A18.2 18.2 0 0 1 8.9 3.5L8.6 3a19.7 19.7 0 0 0-4.9 1.4C.6 9 0 13.5.3 17.9a19.9 19.9 0 0 0 6 3l.8-1.3a13 13 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4a12.7 12.7 0 0 1-2 1l.8 1.3a19.8 19.8 0 0 0 6-3c.5-5.2-.7-9.6-3.5-13.5ZM8.3 15.3c-1.2 0-2.1-1.1-2.1-2.4 0-1.3.9-2.4 2.1-2.4s2.2 1.1 2.1 2.4c0 1.3-.9 2.4-2.1 2.4Zm7.4 0c-1.2 0-2.1-1.1-2.1-2.4 0-1.3.9-2.4 2.1-2.4s2.2 1.1 2.1 2.4c0 1.3-.9 2.4-2.1 2.4Z"/></svg>
+        Discord
+      </a>
+      <a href="https://store.steampowered.com/app/4372150/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.98 2A10 10 0 0 0 2.06 11l5.34 2.2a2.83 2.83 0 0 1 1.6-.5h.14l2.37-3.44v-.05a3.78 3.78 0 1 1 3.78 3.78h-.09l-3.39 2.42v.12a2.84 2.84 0 0 1-5.65.42L2.36 14A10 10 0 1 0 11.98 2Zm-3.7 15.18-1.22-.5a2.13 2.13 0 0 0 3.92-.18 2.13 2.13 0 0 0-2.7-2.78l1.26.52a1.57 1.57 0 1 1-1.26 2.92Zm9.97-7.66a2.52 2.52 0 1 0-2.52 2.52 2.52 2.52 0 0 0 2.52-2.52Zm-4.4 0a1.9 1.9 0 1 1 1.9 1.89 1.9 1.9 0 0 1-1.9-1.89Z"/></svg>
+        Wishlist on Steam
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <img src="assets/hexmap-logo.png" alt="HexMap Games">
+        <span class="fb-name">Hex<b>Map</b> Games</span>
+      </div>
+      <div class="foot-nav">
+        <a href="#studio">Studio</a>
+        <a href="#game">Our Games</a>
+        <a href="#craft">Craft</a>
+        <a href="presskit.html">Press Kit</a>
+        <a href="#contact">Contact</a>
+        <a href="https://x.com/tgm_hexmap" target="_blank" rel="noopener" aria-label="X / Twitter" style="display:flex;align-items:center;">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-6.9 7.9L23 22h-6.4l-5-6.5L5.8 22H2.7l7.4-8.4L1.5 2H8l4.5 6 5.4-6Zm-1.1 18h1.7L7.3 3.8H5.5L17.8 20Z"/></svg>
+        </a>
+        <a href="https://www.youtube.com/@HexMapGames" target="_blank" rel="noopener" aria-label="YouTube" style="display:flex;align-items:center;">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 7.2a3 3 0 0 0-2.1-2.1C19.5 4.5 12 4.5 12 4.5s-7.5 0-9.4.6A3 3 0 0 0 .5 7.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-4.8ZM9.6 15.6V8.4l6.2 3.6-6.2 3.6Z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 HexMap Games · Just one more turn.</span>
+      <span>Thieves Guild Master™ is a trademark of HexMap Games.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const nav=document.getElementById('nav');
+  addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>40));
+
+  const io=new IntersectionObserver((entries)=>{
+    entries.forEach((e)=>{
+      if(e.isIntersecting){
+        const sibs=[...e.target.parentElement.querySelectorAll('.reveal')];
+        e.target.style.transitionDelay=(Math.max(0,sibs.indexOf(e.target))*75)+'ms';
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  },{threshold:0.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  addEventListener('load',()=>{
+    document.querySelectorAll('header .reveal').forEach((el,i)=>{
+      el.style.transitionDelay=(i*100)+'ms';
+      el.classList.add('in');
+    });
+  });
+
+</script>
+</body>
+</html>
